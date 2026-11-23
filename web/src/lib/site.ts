@@ -70,6 +70,8 @@ export function quoteHref(servicio?: string, zona?: string): string {
 export const pageByRoute = (route: string) => pages.find((p) => p.route === route);
 export const services = pages.filter((p) => p.type === 'pillar');
 export const hubs = pages.filter((p) => p.type === 'hub');
+/** Páginas servicio × zona (p. ej. /rehabilitacion-de-madera/sanxenxo/): van en «Zonas» del pie. */
+export const zonePages = pages.filter((p) => p.type === 'subservice' && p.zona);
 
 export function siteUrl(): string {
   const dominio = String(biz.dominio || '').replace(/^https?:\/\//, '').replace(/\/$/, '');

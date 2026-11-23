@@ -169,7 +169,12 @@
   }
  ],
  "cta_final": null,
- "enlaces": [],
+ "enlaces": [
+  {
+   "texto": "Suelos y tarimas",
+   "url": "/suelos-de-madera/"
+  }
+ ],
  "tarjetas": [
   {
    "sustituye": [
@@ -182,21 +187,5 @@
    ]
   }
  ],
- "imagenes": [
-  {
-   "seccion": "Recupera el encanto de tu casa",
-   "src": "/img/rehabilitacion-de-madera/vigas-de-madera.webp",
-   "alt": "Viga de madera reforzada con una placa metálica"
-  },
-  {
-   "seccion": "Una empresa de reformas en Sanxenxo que cuida cada detalle",
-   "src": "/img/rehabilitacion-de-madera/armazones-y-estructuras-de-madera.webp",
-   "alt": "Armazón de madera bajo la cubierta de una casa de piedra"
-  },
-  {
-   "seccion": "Somos profesionales de las maderas en el Salnés",
-   "src": "/img/rehabilitacion-de-madera/refuerzo-y-sustitucion-de-piezas-danadas.webp",
-   "alt": "Carpintero sustituyendo una pieza de madera dañada"
-  }
- ]
+ "imagenes": []
 }

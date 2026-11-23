@@ -561,7 +561,8 @@ def add_subpages(pages: list[dict]) -> None:
         page = {"route": route, "type": "subservice", "params": {"servicio": d["servicio"], "sub": d["slug"]},
                 "title": d["title"], "description": d["description"], "h1": d["h1"], "lead": d["lead"],
                 "intro": d.get("intro", []), "breadcrumbs": bc, "cta": {"servicio": d["servicio"], "label": d.get("cta_label")},
-                "sections": d["sections"], "cta_final": d.get("cta_final"), "links": link_list([parent["route"]])}
+                "sections": d["sections"], "cta_final": d.get("cta_final"), "links": link_list([parent["route"]]),
+                **({"zona": d["zona"]} if d.get("zona") else {})}
         if d.get("hero"):
             page["hero_image"] = image(d["hero"], d.get("hero_alt") or name, hero_size(d["hero"]))
             node["image"] = "https://{{dominio}}" + d["hero"]

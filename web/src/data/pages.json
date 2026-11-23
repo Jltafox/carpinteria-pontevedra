@@ -4907,7 +4907,12 @@
          "text": "reparamos cerchas, correas, pares y otros elementos de la estructura."
         },
         {
-         "lead": "Suelos y tarimas",
+         "lead": [
+          {
+           "a": "Suelos y tarimas",
+           "href": "/suelos-de-madera/"
+          }
+         ],
          "text": "realizamos trabajos de reparación y renovación de suelos de madera, con lijado, acuchillado y barnizado cuando el material lo permite."
         },
         {
@@ -4928,13 +4933,7 @@
         }
        ]
       }
-     ],
-     "image": {
-      "src": "/img/rehabilitacion-de-madera/vigas-de-madera.webp",
-      "alt": "Viga de madera reforzada con una placa metálica",
-      "width": 900,
-      "height": 600
-     }
+     ]
     },
     {
      "kind": "items",
@@ -4984,13 +4983,7 @@
         "Y si tu proyecto incluye otras mejoras, como trabajos de albañilería, fontanería o incluso mudanzas, consúltanos: trataremos de ayudarte a organizar las distintas fases de la reforma y a coordinar a los diferentes gremios para cubrir todas las necesidades y que todo salga como esperas."
        ]
       }
-     ],
-     "image": {
-      "src": "/img/rehabilitacion-de-madera/armazones-y-estructuras-de-madera.webp",
-      "alt": "Armazón de madera bajo la cubierta de una casa de piedra",
-      "width": 900,
-      "height": 600
-     }
+     ]
     },
     {
      "kind": "rich",
@@ -5053,13 +5046,7 @@
        "h3": "Llegamos a toda Galicia",
        "text": "Trabajamos en Sanxenxo, Pontevedra y otras zonas del Salnés, pero si necesitas que nos desplacemos a una localidad de A Coruña, como Pedrouzos, o de Lugo, como cualquiera del entorno de Río Pequeno, también podemos hacerlo."
       }
-     ],
-     "image": {
-      "src": "/img/rehabilitacion-de-madera/refuerzo-y-sustitucion-de-piezas-danadas.webp",
-      "alt": "Carpintero sustituyendo una pieza de madera dañada",
-      "width": 900,
-      "height": 600
-     }
+     ]
     },
     {
      "kind": "rich",
@@ -5083,6 +5070,7 @@
      "label": "Rehabilitación de madera en viviendas"
     }
    ],
+   "zona": "Sanxenxo",
    "hero_image": {
     "src": "/img/rehabilitacion-de-madera/tejados-y-cubiertas-de-madera.webp",
     "alt": "Rehabilitación de la estructura de madera de un tejado",
