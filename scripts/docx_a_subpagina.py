@@ -232,8 +232,8 @@ def main() -> None:
     target = OUT / f"{parts[0]}__{parts[1]}.json"
     if target.exists():  # los enlaces internos se deciden aparte: no se pierden al reconvertir
         previous = json.loads(target.read_text(encoding="utf-8"))
-        page["enlaces"] = previous.get("enlaces", [])
-        page["cambios"] = previous.get("cambios", [])
+        for key in ("enlaces", "cambios", "tarjetas", "imagenes"):
+            page[key] = previous.get(key, [])
     target.write_text(json.dumps(page, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     kinds = ", ".join(f'{s["kind"]}' for s in page["sections"])
     words = len(json.dumps(page, ensure_ascii=False).split())

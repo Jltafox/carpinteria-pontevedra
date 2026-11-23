@@ -169,14 +169,34 @@
   }
  ],
  "cta_final": null,
- "enlaces": [
+ "enlaces": [],
+ "tarjetas": [
   {
-   "texto": "Diseño de muebles a medida",
-   "url": "/muebles-a-medida/"
+   "sustituye": [
+    "Diseño de muebles a medida",
+    "Diseño de cocinas a medida"
+   ],
+   "urls": [
+    "/muebles-a-medida/",
+    "/cocinas-a-medida/"
+   ]
+  }
+ ],
+ "imagenes": [
+  {
+   "seccion": "Recupera el encanto de tu casa",
+   "src": "/img/rehabilitacion-de-madera/vigas-de-madera.webp",
+   "alt": "Viga de madera reforzada con una placa metálica"
   },
   {
-   "texto": "Diseño de cocinas a medida",
-   "url": "/cocinas-a-medida/diseno/"
+   "seccion": "Una empresa de reformas en Sanxenxo que cuida cada detalle",
+   "src": "/img/rehabilitacion-de-madera/armazones-y-estructuras-de-madera.webp",
+   "alt": "Armazón de madera bajo la cubierta de una casa de piedra"
+  },
+  {
+   "seccion": "Somos profesionales de las maderas en el Salnés",
+   "src": "/img/rehabilitacion-de-madera/refuerzo-y-sustitucion-de-piezas-danadas.webp",
+   "alt": "Carpintero sustituyendo una pieza de madera dañada"
   }
  ]
 }

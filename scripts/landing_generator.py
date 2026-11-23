@@ -461,6 +461,29 @@ def apply_changes(page: dict, changes: list[dict]) -> None:
             print(f"⚠ {page['route']}: no encuentro «{change['de']}» para cambiarlo")
 
 
+def add_cards(page: dict, specs: list[dict], pages: list[dict]) -> None:
+    """Sustituye líneas sueltas (nombres de servicios) por tarjetas con la foto y el texto del listado de la home."""
+    home = next(p for p in pages if p["type"] == "home")
+    catalog = {c["url"]: c for s in home["sections"] if s["kind"] == "cards" for c in s["cards"]}
+    for spec in specs:
+        cards = [dict(catalog[u]) for u in spec["urls"]]
+        n, done = len(spec["sustituye"]), False
+        for s in page["sections"]:
+            for item in s.get("items", []):
+                more = item.get("more", [])
+                for k in range(len(more) - n + 1):
+                    if [plain(x) for x in more[k:k + n]] == spec["sustituye"]:
+                        more[k:k + n] = [{"cards": cards}]
+                        done = True
+                        break
+                if done:
+                    break
+            if done:
+                break
+        if not done:
+            print(f"⚠ {page['route']}: no encuentro {spec['sustituye']} para poner tarjetas")
+
+
 def add_links(page: dict, links: list[dict]) -> None:
     """Convierte en enlace la primera aparición de cada «texto» (dentro de su «contexto», si se indica).
     Solo cambia la estructura: el texto unido de cada campo es idéntico al del redactor."""
@@ -543,6 +566,13 @@ def add_subpages(pages: list[dict]) -> None:
             page["hero_image"] = image(d["hero"], d.get("hero_alt") or name, hero_size(d["hero"]))
             node["image"] = "https://{{dominio}}" + d["hero"]
         apply_changes(page, d.get("cambios", []))
+        add_cards(page, d.get("tarjetas", []), pages)
+        for img in d.get("imagenes", []):  # foto lateral de una sección, por su H2
+            section = next((s for s in page["sections"] if s.get("h2") == img["seccion"]), None)
+            if section is None:
+                print(f"⚠ {route}: no hay sección «{img['seccion']}» para la imagen")
+            else:
+                section["image"] = image(img["src"], img["alt"], hero_size(img["src"]))
         add_links(page, d.get("enlaces", []))
         page["jsonld"] = {"@context": "https://schema.org",
                           "@graph": [node, breadcrumb_ld(bc)] + ([faq_ld(faqs)] if faqs else [])}
@@ -571,7 +601,8 @@ def page_text(page: dict) -> str:
     for section in page["sections"]:
         parts += section.get("paragraphs", []) + section.get("list", []) + section.get("factors", [])
         parts += [section.get("text", "")] + [plain(i["text"]) for i in section.get("items", []) + section.get("steps", [])]
-        parts += [plain(m) for i in section.get("items", []) + section.get("steps", []) for m in i.get("more", [])]
+        parts += [plain(m) for i in section.get("items", []) + section.get("steps", []) for m in i.get("more", [])
+                  if not isinstance(m, dict)]
         parts += [c["text"] for c in section.get("cards", [])]
         parts += [f["q"] + " " + f["a"] for f in section.get("faqs", [])]
         parts += [block_text(b) for b in section.get("blocks", []) + [x for x in section.get("intro", []) if isinstance(x, dict)]]

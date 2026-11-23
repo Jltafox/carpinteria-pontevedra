@@ -2,6 +2,7 @@
 import ConsentMap from './ConsentMap.astro';
 import Img from './Img.astro';
 import Inline from './Inline.astro';
+import CardRows from './CardRows.astro';
 import { biz, fill, mapsEmbedSrc, phoneLabel, quoteHref, telHref } from '../lib/site';
 
 interface Props {
@@ -16,12 +17,13 @@ const testimonials = biz.testimonios || [];
 const mapSrc = s.kind === 'nap' ? mapsEmbedSrc() : '';
 const dark = s.kind === 'process';
 ---
-<section class:list={['block', { dark }]} id={s.kind === 'nap' ? 'donde-estamos' : undefined}>
+<section class:list={['block', { dark, 'has-aside': s.image }]} id={s.kind === 'nap' ? 'donde-estamos' : undefined}>
   <div class="wrap">
     <header class="block-head">
       <span class="num">{num}</span>
       <h2>{fill(s.h2)}</h2>
     </header>
+    {s.image && <Img image={s.image} class="aside-img" sizes="(min-width: 900px) 40vw, 100vw" />}
 
     {s.kind === 'text' && (
       <div class="prose">
@@ -60,7 +62,7 @@ const dark = s.kind === 'process';
             <div>
               <h3>{item.url ? <a href={item.url}>{fill(item.h3)}</a> : fill(item.h3)}</h3>
               <p><Inline text={item.text} /></p>
-              {(item.more || []).map((m: any) => <p><Inline text={m} /></p>)}
+              {(item.more || []).map((m: any) => m?.cards ? <CardRows cards={m.cards} class="rows-inline" /> : <p><Inline text={m} /></p>)}
             </div>
           </div>
         ))}
@@ -105,22 +107,7 @@ const dark = s.kind === 'process';
       </div>
     )}
 
-    {s.kind === 'cards' && (
-      <ul class="rows">
-        {s.cards.map((c: any) => (
-          <li>
-            <a class="row" href={c.url}>
-              {c.image && <Img image={c.image} class="row-img" />}
-              <span class="row-text">
-                <span class="row-title">{c.title}</span>
-                <span class="row-desc">{c.text}</span>
-              </span>
-              <span class="row-arrow" aria-hidden="true">→</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    )}
+    {s.kind === 'cards' && <CardRows cards={s.cards} />}
 
     {s.kind === 'links' && (
       <div class="prose">

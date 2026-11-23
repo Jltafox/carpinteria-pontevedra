@@ -257,3 +257,16 @@ code { font-size: 0.85em; }
 @media (min-width: 1100px) { .steps.wide { grid-template-columns: repeat(5, 1fr); } }
 .steps.own-numbers li::before { content: none; }
 .item p + p { margin-top: 0.75em; }
+
+/* Imagen lateral de una sección: a la derecha en escritorio, bajo el título en móvil */
+.aside-img { display: block; margin: 0 0 1.6rem; }
+@media (min-width: 900px) {
+  .block.has-aside .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr); column-gap: 56px; align-items: start; }
+  .block.has-aside .block-head { grid-column: 1 / -1; }
+  .block.has-aside .wrap > :not(.block-head):not(.aside-img) { grid-column: 1; }
+  .block.has-aside .aside-img { grid-column: 2; grid-row: 2 / span 4; margin: 0; position: sticky; top: 96px; }
+  .block.has-aside .items { grid-template-columns: 1fr; }
+}
+/* Tarjetas de servicio dentro de un apartado */
+.rows-inline { margin: 1rem 0 1.2rem; }
+.rows-inline .row-title { font-size: 1.15rem; }

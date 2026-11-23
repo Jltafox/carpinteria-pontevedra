@@ -1,0 +1,24 @@
+---
+// Filas de tarjetas con miniatura, título, descripción y flecha (listados de servicios).
+import Img from './Img.astro';
+
+interface Props {
+  cards: { url: string; title: string; text: string; image?: any }[];
+  class?: string;
+}
+const { cards, class: className = '' } = Astro.props;
+---
+<ul class:list={['rows', className]}>
+  {cards.map((c) => (
+    <li>
+      <a class="row" href={c.url}>
+        {c.image && <Img image={c.image} class="row-img" />}
+        <span class="row-text">
+          <span class="row-title">{c.title}</span>
+          <span class="row-desc">{c.text}</span>
+        </span>
+        <span class="row-arrow" aria-hidden="true">→</span>
+      </a>
+    </li>
+  ))}
+</ul>
