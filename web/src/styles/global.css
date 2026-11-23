@@ -256,3 +256,4 @@ code { font-size: 0.85em; }
 @media (min-width: 760px) { .steps.wide { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 1100px) { .steps.wide { grid-template-columns: repeat(5, 1fr); } }
 .steps.own-numbers li::before { content: none; }
+.item p + p { margin-top: 0.75em; }

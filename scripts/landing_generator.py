@@ -530,7 +530,10 @@ def add_subpages(pages: list[dict]) -> None:
         bc = crumbs((parent["h1"], parent["route"]), (d["miga"], route))
         faqs = [q for s in d["sections"] if s["kind"] == "faq" for q in s["faqs"]]
         node = {"@type": "Service", "@id": service_id, "name": name, "serviceType": name, "description": d["description"],
-                "url": "https://{{dominio}}" + route, "provider": {"@id": BUSINESS_ID}, "areaServed": bp.area_served(),
+                "url": "https://{{dominio}}" + route, "provider": {"@id": BUSINESS_ID},
+                "areaServed": ({"@type": "City", "name": d["zona"], "containedInPlace": {"@type": "AdministrativeArea",
+                                "name": "Provincia de " + ("A Coruña" if d["zona"] in bp.CORUNA else "Pontevedra")}}
+                               if d.get("zona") else bp.area_served()),
                 "isRelatedTo": {"@id": "https://{{dominio}}" + parent["route"] + "#servicio"}}
         page = {"route": route, "type": "subservice", "params": {"servicio": d["servicio"], "sub": d["slug"]},
                 "title": d["title"], "description": d["description"], "h1": d["h1"], "lead": d["lead"],
@@ -553,6 +556,12 @@ def add_subpages(pages: list[dict]) -> None:
                 for offer in n.get("hasOfferCatalog", {}).get("itemListElement", []):
                     if offer["itemOffered"]["name"] == d["item_padre"]:
                         offer["itemOffered"].update({"@id": service_id, "url": "https://{{dominio}}" + route})
+        if d.get("enlace_padre"):  # p. ej. la página de zona aparece en «Dónde trabajamos» del pilar
+            section = next((s for s in parent["sections"] if s.get("h2") == d["enlace_padre"]), None)
+            if section is None:
+                print(f"⚠ {route}: el pilar no tiene la sección «{d['enlace_padre']}»")
+            else:
+                section.setdefault("links", []).append({"url": route, "label": name})
         pages.insert(pages.index(parent) + 1, page)
 
 

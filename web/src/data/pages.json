@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-14",
+ "generado": "2026-11-23",
  "aviso": "Generado por scripts/landing_generator.py: no editar a mano.",
  "pages": [
   {
@@ -4289,6 +4289,10 @@
       {
        "url": "/santiago-de-compostela/",
        "label": "Carpintería en Santiago de Compostela"
+      },
+      {
+       "url": "/rehabilitacion-de-madera/sanxenxo/",
+       "label": "Rehabilitación de madera en Sanxenxo"
       }
      ]
     },
@@ -4844,6 +4848,265 @@
     "alt": "Rehabilitación de vigas y estructura de tejado de madera",
     "width": 1500,
     "height": 1000
+   }
+  },
+  {
+   "route": "/rehabilitacion-de-madera/sanxenxo/",
+   "type": "subservice",
+   "params": {
+    "servicio": "rehabilitacion-de-madera",
+    "sub": "sanxenxo"
+   },
+   "title": "Rehabilitación de madera en Sanxenxo | Urexal",
+   "description": "Rehabilitación y reformas de madera en Sanxenxo: tejados, vigas, forjados, suelos y muebles antiguos. Taller propio y presupuesto sin compromiso.",
+   "h1": "Rehabilitación y reformas de madera en Sanxenxo",
+   "lead": [
+    {
+     "b": "Recuperamos los muebles y las estructuras de tu vivienda sin renunciar a su carácter original."
+    }
+   ],
+   "intro": [
+    "En Carpintería Urexal realizamos trabajos de rehabilitación y reformas de madera en Sanxenxo para que puedas volver a disfrutar de la calidez y personalidad de este noble material."
+   ],
+   "breadcrumbs": [
+    {
+     "name": "Inicio",
+     "url": "/"
+    },
+    {
+     "name": "Rehabilitación de madera en viviendas",
+     "url": "/rehabilitacion-de-madera/"
+    },
+    {
+     "name": "Sanxenxo",
+     "url": "/rehabilitacion-de-madera/sanxenxo/"
+    }
+   ],
+   "cta": {
+    "servicio": "rehabilitacion-de-madera",
+    "label": "Pide presupuesto para rehabilitar tu vivienda"
+   },
+   "sections": [
+    {
+     "kind": "rich",
+     "h2": "Recupera el encanto de tu casa",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La madera tiene un encanto especial, pero el paso del tiempo, la humedad o los insectos pueden deteriorar sus elementos estructurales."
+      },
+      {
+       "type": "p",
+       "text": "Estos son algunos de los trabajos de rehabilitación y reformas de madera que realizamos en Sanxenxo:"
+      },
+      {
+       "type": "ul",
+       "items": [
+        {
+         "lead": "Tejados y cubiertas",
+         "text": "reparamos cerchas, correas, pares y otros elementos de la estructura."
+        },
+        {
+         "lead": "Suelos y tarimas",
+         "text": "realizamos trabajos de reparación y renovación de suelos de madera, con lijado, acuchillado y barnizado cuando el material lo permite."
+        },
+        {
+         "lead": "Muebles, puertas y ventanas antiguas",
+         "text": "recuperamos su aspecto y funcionalidad mediante reparaciones, renovación de acabados y tratamientos específicos cuando son necesarios."
+        },
+        {
+         "lead": "Vigas de madera",
+         "text": "estudiamos su estado para valorar si es posible repararlas o reforzarlas, o si necesitan una sustitución."
+        },
+        {
+         "lead": "Forjados",
+         "text": "intervenimos en viguetas y entablados para recuperar la resistencia y estabilidad de la estructura."
+        },
+        {
+         "lead": "Armazones y estructuras interiores",
+         "text": "rehabilitamos entramados, pilares y estructuras de buhardillas."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "items",
+     "h2": "Una empresa de reformas en Sanxenxo que cuida cada detalle",
+     "intro": [
+      {
+       "type": "p",
+       "text": "Sanxenxo, también conocido como Sangenjo, es uno de los municipios más icónicos de la comarca del Salnés, en la provincia de Pontevedra. Tanto en el centro de Sanxenxo como en parroquias como Noalla o Villalonga, todavía encontramos viviendas tradicionales con elementos de madera que merece la pena conservar."
+      },
+      {
+       "type": "p",
+       "text": "En estas zonas tan próximas a la costa, la humedad puede acelerar determinados procesos de deterioro, especialmente cuando existen filtraciones o problemas de ventilación. Por eso, si estás pensando en realizar reformas en Sanxenxo, deberías empezar por revisar el estado de las estructuras de madera."
+      }
+     ],
+     "items": [
+      {
+       "h3": "¿Necesitas muebles en Sanxenxo? También hacemos carpintería a medida",
+       "text": "Además de trabajar en la rehabilitación y reforma de estructuras de madera, contamos con nuestro propio taller de carpintería en A Estrada. Desde aquí, diseñamos soluciones personalizadas para nuestros clientes, cuyas buenas opiniones son nuestro mejor impulso.",
+       "more": [
+        "Desde un mueble que aproveche un rincón difícil hasta una cocina completamente nueva, te ayudamos a crear el diseño, definir la estética y elegir los materiales para que cada espacio resulte cómodo y acogedor. Descubre nuestros servicios a medida:",
+        [
+         {
+          "a": "Diseño de muebles a medida",
+          "href": "/muebles-a-medida/"
+         }
+        ],
+        [
+         {
+          "a": "Diseño de cocinas a medida",
+          "href": "/cocinas-a-medida/diseno/"
+         }
+        ],
+        "Y si tu proyecto incluye otras mejoras, como trabajos de albañilería, fontanería o incluso mudanzas, consúltanos: trataremos de ayudarte a organizar las distintas fases de la reforma y a coordinar a los diferentes gremios para cubrir todas las necesidades y que todo salga como esperas."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "rich",
+     "h2": "¿Cuánto cuestan las reformas de madera en Sanxenxo?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Hay muchos elementos que definen el precio final:"
+      },
+      {
+       "type": "ul",
+       "items": [
+        {
+         "text": "El tipo de estructura y su estado."
+        },
+        {
+         "text": "La cantidad de madera que haya que reparar o sustituir."
+        },
+        {
+         "text": "La superficie, las condiciones de acceso al edificio y los medios necesarios para realizar los trabajos."
+        },
+        {
+         "text": "La organización de las obras, incluidos el transporte de materiales, la retirada de elementos deteriorados o la coordinación con otros profesionales de la construcción."
+        },
+        {
+         "text": "Adaptación normativa: los materiales empleados deben cumplir los requisitos técnicos y de seguridad aplicables en España y, cuando corresponda, la normativa de la Unión Europea."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "text": [
+        {
+         "b": "¿Quieres saber cuánto puede costar tu proyecto?"
+        },
+        " Ponte en contacto con nosotros para que podamos valorar la intervención y explicarte todas las posibilidades."
+       ]
+      },
+      {
+       "type": "cta",
+       "label": "Solicita tu presupuesto sin compromiso"
+      }
+     ]
+    },
+    {
+     "kind": "items",
+     "h2": "Somos profesionales de las maderas en el Salnés",
+     "intro": [
+      {
+       "type": "p",
+       "text": "Cuando alguien busca empresas de reformas en Sanxenxo, quiere encontrar un equipo que conozca su oficio, que explique de manera transparente las posibilidades y que se implique en el resultado final."
+      },
+      {
+       "type": "p",
+       "text": "En Carpintería Urexal ponemos nuestros años de experiencia en trabajos de madera al servicio de cada proyecto. Combinamos técnicas tradicionales de carpintería con la tecnología más actual para estudiar las estructuras y plantear soluciones adaptadas a cada vivienda."
+      }
+     ],
+     "items": [
+      {
+       "h3": "Llegamos a toda Galicia",
+       "text": "Trabajamos en Sanxenxo, Pontevedra y otras zonas del Salnés, pero si necesitas que nos desplacemos a una localidad de A Coruña, como Pedrouzos, o de Lugo, como cualquiera del entorno de Río Pequeno, también podemos hacerlo."
+      }
+     ]
+    },
+    {
+     "kind": "rich",
+     "h2": "Dale una nueva vida a tu vivienda con Carpintería Urexal",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Una casa puede guardar años de historia y seguir siendo un lugar cómodo y seguro para vivir. A veces, lo único que necesita es recuperar esas estructuras de madera que la hacen única."
+      },
+      {
+       "type": "p",
+       "text": "Si estás pensando en rehabilitar tu hogar, cuéntanos qué te preocupa o qué te gustaría renovar. Y, si buscas una valoración gratis, consulta si podemos ofrecértela en tu caso. Estaremos encantados de escuchar tus ideas y ayudarte a elegir entre todas las posibilidades."
+      }
+     ]
+    }
+   ],
+   "cta_final": null,
+   "links": [
+    {
+     "url": "/rehabilitacion-de-madera/",
+     "label": "Rehabilitación de madera en viviendas"
+    }
+   ],
+   "hero_image": {
+    "src": "/img/rehabilitacion-de-madera/tejados-y-cubiertas-de-madera.webp",
+    "alt": "Rehabilitación de la estructura de madera de un tejado",
+    "width": 900,
+    "height": 600
+   },
+   "jsonld": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://{{dominio}}/rehabilitacion-de-madera/sanxenxo/#servicio",
+      "name": "Rehabilitación de madera en Sanxenxo",
+      "serviceType": "Rehabilitación de madera en Sanxenxo",
+      "description": "Rehabilitación y reformas de madera en Sanxenxo: tejados, vigas, forjados, suelos y muebles antiguos. Taller propio y presupuesto sin compromiso.",
+      "url": "https://{{dominio}}/rehabilitacion-de-madera/sanxenxo/",
+      "provider": {
+       "@id": "https://{{dominio}}/#negocio"
+      },
+      "areaServed": {
+       "@type": "City",
+       "name": "Sanxenxo",
+       "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Provincia de Pontevedra"
+       }
+      },
+      "isRelatedTo": {
+       "@id": "https://{{dominio}}/rehabilitacion-de-madera/#servicio"
+      },
+      "image": "https://{{dominio}}/img/rehabilitacion-de-madera/tejados-y-cubiertas-de-madera.webp"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://{{dominio}}/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Rehabilitación de madera en viviendas",
+        "item": "https://{{dominio}}/rehabilitacion-de-madera/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Sanxenxo",
+        "item": "https://{{dominio}}/rehabilitacion-de-madera/sanxenxo/"
+       }
+      ]
+     }
+    ]
    }
   },
   {

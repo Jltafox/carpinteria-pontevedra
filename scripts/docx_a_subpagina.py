@@ -91,7 +91,8 @@ def rich(p: dict):
 
 
 def cta_label(text: str) -> str | None:
-    m = re.match(r"^\**\s*CTA\s*\**\s*:\s*(.+)$", text, re.I)
+    """Texto del botón de un párrafo «CTA: …»; "" si el CTA está vacío; None si no es un CTA."""
+    m = re.match(r"^\**\s*CTA\s*\**\s*:\s*(.*)$", text, re.I)
     return m.group(1).strip() if m else None
 
 
@@ -117,8 +118,9 @@ def blocks_of(items: list[dict]) -> list[dict]:
     """Párrafos, viñetas agrupadas en listas y CTA, en orden."""
     blocks: list[dict] = []
     for p in items:
-        if (label := cta_label(p["text"])):
-            blocks.append({"type": "cta", "label": label})
+        if (label := cta_label(p["text"])) is not None:
+            if label:  # un «CTA:» vacío no genera nada
+                blocks.append({"type": "cta", "label": label})
         elif p["bullet"]:
             if not blocks or blocks[-1]["type"] != "ul":
                 blocks.append({"type": "ul", "items": []})
@@ -141,8 +143,8 @@ def section(h2: str, body: list[dict]) -> dict:
             groups[-1]["body"].append(p)
     # Un CTA al final del último apartado es el botón de la sección, no parte del apartado
     cta = None
-    if groups and groups[-1]["body"] and cta_label(groups[-1]["body"][-1]["text"]):
-        cta = cta_label(groups[-1]["body"].pop(-1)["text"])
+    if groups and groups[-1]["body"] and cta_label(groups[-1]["body"][-1]["text"]) is not None:
+        cta = cta_label(groups[-1]["body"].pop(-1)["text"]) or None
     text_of = lambda g: " ".join(clean(p["text"]) for p in g["body"] if not p["bullet"])
 
     def item(g: dict, key: str = "h3") -> dict:
@@ -169,8 +171,13 @@ def convert(path: Path) -> dict:
     ps = paragraphs(path)
     h1 = next((clean(p["text"]) for p in ps if p["level"] == 1), "")
     head, chunks = [], []
+    note = False
     for p in ps:
         if p["level"] == 1:
+            continue
+        if note or p["text"].startswith("["):  # nota del redactor entre corchetes: se omite entera
+            note = not p["text"].rstrip().endswith("]")
+            print(f"  ↷ omitido (nota entre corchetes): {p['text'][:70]}")
             continue
         if p["level"] == 2:
             chunks.append({"h2": clean(p["text"]), "body": []})
@@ -180,7 +187,6 @@ def convert(path: Path) -> dict:
             head.append(p)
     intro = [b for b in blocks_of(head)]
     lead = next((b["text"] for b in intro if b["type"] == "p"), "")
-    lead = "".join(x if isinstance(x, str) else x["b"] for x in lead) if isinstance(lead, list) else lead
     page = {
         "h1": h1,
         "lead": lead,
@@ -211,6 +217,8 @@ def main() -> None:
     ap.add_argument("--item-padre", help="subservicio del pilar que enlazará a esta página")
     ap.add_argument("--hero", help="imagen de portada (/img/...)")
     ap.add_argument("--hero-alt", default="")
+    ap.add_argument("--zona", help="municipio de la página (servicio × zona): su areaServed es ese municipio")
+    ap.add_argument("--enlace-padre", help="H2 de la sección de enlaces del pilar donde añadir esta página")
     args = ap.parse_args()
 
     parts = args.ruta.strip("/").split("/")
@@ -218,7 +226,8 @@ def main() -> None:
         sys.exit("✗ La ruta debe ser /servicio/slug/")
     page = {"ruta": f"/{parts[0]}/{parts[1]}/", "servicio": parts[0], "slug": parts[1], "title": args.title,
             "description": args.description, "miga": args.miga, "item_padre": args.item_padre,
-            "hero": args.hero, "hero_alt": args.hero_alt, **convert(args.docx)}
+            "hero": args.hero, "hero_alt": args.hero_alt, "zona": args.zona, "enlace_padre": args.enlace_padre,
+            **convert(args.docx)}
     OUT.mkdir(parents=True, exist_ok=True)
     target = OUT / f"{parts[0]}__{parts[1]}.json"
     if target.exists():  # los enlaces internos se deciden aparte: no se pierden al reconvertir
