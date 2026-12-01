@@ -1,5 +1,5 @@
 {
- "aviso": "Imágenes generadas con IA: se muestran con la etiqueta «Imagen generada con IA» (art. 50 Reglamento UE 2024/1689). scripts/import_images.py añade aquí cada imagen importada desde fotos-nanobanana/. No añadir fotos reales.",
+ "aviso": "Imágenes generadas con IA: se muestran con la etiqueta «Imagen ilustrativa · IA» (art. 50 Reglamento UE 2024/1689). scripts/import_images.py añade aquí cada imagen importada desde fotos-nanobanana/. No añadir fotos reales.",
  "imagenes": [
   "/img/armarios-a-medida/armarios-empotrados.webp",
   "/img/armarios-a-medida/despensas-a-medida.webp",

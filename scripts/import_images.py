@@ -95,7 +95,7 @@ def main() -> None:
 
 
 def register_ai(destinos: list[str]) -> None:
-    """Las fotos de fotos-nanobanana/ son de IA: la web les pone la etiqueta «Imagen generada con IA»."""
+    """Las fotos de fotos-nanobanana/ son de IA: la web les pone la etiqueta «Imagen ilustrativa · IA»."""
     path = ROOT / "web" / "src" / "data" / "imagenes-ia.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     data["imagenes"] = sorted(set(data["imagenes"]) | {"/" + d.split("web/public/", 1)[1] for d in destinos})

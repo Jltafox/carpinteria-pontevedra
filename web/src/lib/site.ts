@@ -49,7 +49,7 @@ export function pruneTokens(value: any): any {
 /** true si el archivo existe en public/ (fotos que aún no se han subido se muestran como hueco en desarrollo). */
 export const hasPublicFile = (src: string) => existsSync(join(process.cwd(), 'public', src));
 
-/** Imagen generada con IA: se muestra con la etiqueta «Imagen generada con IA». */
+/** Imagen generada con IA: se muestra con la etiqueta «Imagen ilustrativa · IA». */
 const AI_IMAGES = new Set<string>(aiImages.imagenes);
 export const isAiImage = (src: string) => AI_IMAGES.has(src);
 
