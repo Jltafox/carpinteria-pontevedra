@@ -3,6 +3,7 @@ import ConsentMap from './ConsentMap.astro';
 import Img from './Img.astro';
 import Inline from './Inline.astro';
 import CardRows from './CardRows.astro';
+import Mosaic from './Mosaic.astro';
 import { biz, fill, mapsEmbedSrc, phoneLabel, quoteHref, telHref } from '../lib/site';
 
 interface Props {
@@ -118,7 +119,9 @@ const dark = s.kind === 'process';
       </div>
     )}
 
-    {s.kind === 'gallery' && (
+    {s.kind === 'gallery' && s.layout === 'mosaic' && <Mosaic images={s.images} />}
+
+    {s.kind === 'gallery' && s.layout !== 'mosaic' && (
       <div class="gallery">
         {s.images.map((img: any) => (
           <figure>

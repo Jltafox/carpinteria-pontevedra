@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-23",
+ "generado": "2026-12-02",
  "aviso": "Generado por scripts/landing_generator.py: no editar a mano.",
  "pages": [
   {
@@ -122,6 +122,55 @@
      ]
     },
     {
+     "kind": "gallery",
+     "h2": "Trabajos realizados",
+     "images": [
+      {
+       "src": "/img/trabajos/cocina-isla-barra-madera.webp",
+       "alt": "Cocina blanca con isla y barra de madera oscura",
+       "width": 1600,
+       "height": 1200
+      },
+      {
+       "src": "/img/trabajos/cocina-blanca-cocina-bilbaina.webp",
+       "alt": "Cocina blanca con cocina bilbaína y luz bajo los muebles altos",
+       "width": 1600,
+       "height": 1200
+      },
+      {
+       "src": "/img/trabajos/cocina-barra-madera-columna.webp",
+       "alt": "Cocina con barra de madera, muebles blancos y columna de frigorífico",
+       "width": 1600,
+       "height": 1200
+      },
+      {
+       "src": "/img/trabajos/cocina-en-u.webp",
+       "alt": "Cocina en U con muebles blancos y encimera clara",
+       "width": 1600,
+       "height": 1200
+      },
+      {
+       "src": "/img/trabajos/armarios-empotrados-blancos.webp",
+       "alt": "Armarios empotrados blancos de suelo a techo",
+       "width": 1600,
+       "height": 1200
+      },
+      {
+       "src": "/img/trabajos/interior-armario-baldas-cajones.webp",
+       "alt": "Interior de armario a medida con baldas y cajones",
+       "width": 1600,
+       "height": 1200
+      },
+      {
+       "src": "/img/trabajos/lavadero-a-medida.webp",
+       "alt": "Lavadero a medida con mueble de madera y columna para lavadora y secadora",
+       "width": 1200,
+       "height": 1600
+      }
+     ],
+     "layout": "mosaic"
+    },
+    {
      "kind": "process",
      "h2": "Cómo trabajamos y en qué plazos",
      "steps": [
@@ -140,30 +189,6 @@
       {
        "h3": "Fabricación y montaje",
        "text": "Fabricamos en nuestro taller de A Estrada y lo monta nuestro propio equipo."
-      }
-     ]
-    },
-    {
-     "kind": "gallery",
-     "h2": "Trabajos realizados",
-     "images": [
-      {
-       "src": "/img/home/trabajo-1.webp",
-       "alt": "Taller de carpintería con muebles de madera a medida · trabajo 1",
-       "width": 1200,
-       "height": 900
-      },
-      {
-       "src": "/img/home/trabajo-2.webp",
-       "alt": "Taller de carpintería con muebles de madera a medida · trabajo 2",
-       "width": 1200,
-       "height": 900
-      },
-      {
-       "src": "/img/home/trabajo-3.webp",
-       "alt": "Taller de carpintería con muebles de madera a medida · trabajo 3",
-       "width": 1200,
-       "height": 900
       }
      ]
     },

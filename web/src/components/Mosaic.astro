@@ -1,0 +1,56 @@
+---
+// Mosaico de fotos: una grande, cuatro pequeñas y dos anchas (en móvil, dos columnas).
+// Al pulsar una foto se abre en grande en un <dialog>: la versión de 1600 px solo se descarga entonces,
+// la URL no cambia y no se crean páginas nuevas. Esc, la X o pulsar fuera cierran; las flechas pasan de foto.
+import Img from './Img.astro';
+
+interface Props {
+  images: { src: string; alt: string; width: number; height: number }[];
+}
+const { images } = Astro.props;
+const sizes = (i: number) => (i === 0 ? '(min-width: 760px) 50vw, 100vw' : i >= 5 ? '(min-width: 760px) 50vw, 50vw' : '(min-width: 760px) 25vw, 50vw');
+---
+<div class="mosaic">
+  {images.map((img, i) => (
+    <button type="button" class:list={['mosaic-item', `m${i + 1}`]} data-index={i} data-full={img.src} data-alt={img.alt}
+      aria-label={`Ampliar foto: ${img.alt}`}>
+      <Img image={img} sizes={sizes(i)} />
+    </button>
+  ))}
+</div>
+<dialog class="lightbox" aria-label="Foto ampliada">
+  <figure>
+    <img alt="" />
+    <figcaption></figcaption>
+  </figure>
+  <button type="button" class="lightbox-btn lightbox-close" aria-label="Cerrar">×</button>
+  <button type="button" class="lightbox-btn lightbox-prev" aria-label="Foto anterior">‹</button>
+  <button type="button" class="lightbox-btn lightbox-next" aria-label="Foto siguiente">›</button>
+</dialog>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.mosaic').forEach((mosaic) => {
+    const dialog = mosaic.nextElementSibling as HTMLDialogElement;
+    const img = dialog.querySelector('img')!;
+    const caption = dialog.querySelector('figcaption')!;
+    const items = [...mosaic.querySelectorAll<HTMLButtonElement>('.mosaic-item')];
+    let current = 0;
+    const show = (i: number) => {
+      current = (i + items.length) % items.length;
+      const item = items[current];
+      img.src = item.dataset.full || '';
+      img.alt = item.dataset.alt || '';
+      caption.textContent = item.dataset.alt || '';
+    };
+    items.forEach((item, i) => item.addEventListener('click', () => { show(i); dialog.showModal(); }));
+    dialog.querySelector('.lightbox-close')!.addEventListener('click', () => dialog.close());
+    dialog.querySelector('.lightbox-prev')!.addEventListener('click', () => show(current - 1));
+    dialog.querySelector('.lightbox-next')!.addEventListener('click', () => show(current + 1));
+    dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); }); // pulsar fuera
+    dialog.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') show(current - 1);
+      if (e.key === 'ArrowRight') show(current + 1);
+    });
+    dialog.addEventListener('close', () => items[current].focus());
+  });
+</script>

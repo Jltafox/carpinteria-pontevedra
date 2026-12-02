@@ -70,6 +70,31 @@ ENLACES = {
     ],
 }
 
+# Mosaico de trabajos reales en la home (02/12/2026): fotos en web/public/img/trabajos/ (originales en fotos-reales/).
+# Son fotos reales: no van en web/src/data/imagenes-ia.json, así que no llevan la etiqueta de IA.
+TRABAJOS_HOME = [
+    ("/img/trabajos/cocina-isla-barra-madera.webp", "Cocina blanca con isla y barra de madera oscura"),
+    ("/img/trabajos/cocina-blanca-cocina-bilbaina.webp", "Cocina blanca con cocina bilbaína y luz bajo los muebles altos"),
+    ("/img/trabajos/cocina-barra-madera-columna.webp", "Cocina con barra de madera, muebles blancos y columna de frigorífico"),
+    ("/img/trabajos/cocina-en-u.webp", "Cocina en U con muebles blancos y encimera clara"),
+    ("/img/trabajos/armarios-empotrados-blancos.webp", "Armarios empotrados blancos de suelo a techo"),
+    ("/img/trabajos/interior-armario-baldas-cajones.webp", "Interior de armario a medida con baldas y cajones"),
+    ("/img/trabajos/lavadero-a-medida.webp", "Lavadero a medida con mueble de madera y columna para lavadora y secadora"),
+]
+
+
+def home_mosaic(page: dict) -> None:
+    """Rellena «Trabajos realizados» con las fotos reales y lo coloca tras «Por qué elegir…»."""
+    gallery = next((s for s in page["sections"] if s["kind"] == "gallery"), None)
+    if gallery is None or not TRABAJOS_HOME:
+        return
+    gallery["images"] = [image(src, alt, hero_size(src)) for src, alt in TRABAJOS_HOME]
+    gallery["layout"] = "mosaic"
+    page["sections"].remove(gallery)
+    why = next(i for i, s in enumerate(page["sections"]) if s["kind"] == "items")
+    page["sections"].insert(why + 1, gallery)
+
+
 # H2 optimizados con el keyword research por URL (05/11/2026): {ruta: {H2 generado: H2 definitivo}}.
 # Se quedan comunes los de plazos, zona de trabajo y servicios relacionados.
 H2 = {
@@ -634,6 +659,8 @@ def main() -> None:
         for section in page["sections"]:
             section["h2"] = renames.pop(section.get("h2"), section.get("h2"))
         add_links(page, ENLACES.get(page["route"], []))
+        if page["type"] == "home":
+            home_mosaic(page)
         if renames:  # un H2 de la tabla que ya no existe en la página: avisar en vez de ignorarlo
             print(f"⚠ {page['route']}: H2 sin coincidencia en la tabla: {', '.join(renames)}")
     areas = [p for p in pages if p["type"] == "service-area"]
