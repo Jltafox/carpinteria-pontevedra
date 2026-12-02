@@ -296,3 +296,9 @@ code { font-size: 0.85em; }
 .lightbox-close { top: 14px; right: 14px; }
 .lightbox-prev { left: 14px; top: 50%; transform: translateY(-50%); }
 .lightbox-next { right: 14px; top: 50%; transform: translateY(-50%); }
+
+/* Subpáginas bajo un servicio del listado (home) */
+.row-sub { margin: -6px 0 14px calc(120px + 20px); font-size: 0.88rem; color: var(--muted); }
+.row-sub span { margin-right: 4px; }
+.row-sub a { color: var(--ink); }
+@media (max-width: 600px) { .row-sub { margin-left: calc(84px + 14px); } }

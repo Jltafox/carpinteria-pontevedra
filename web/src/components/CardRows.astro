@@ -3,7 +3,7 @@
 import Img from './Img.astro';
 
 interface Props {
-  cards: { url: string; title: string; text: string; image?: any }[];
+  cards: { url: string; title: string; text: string; image?: any; sub?: { url: string; label: string }[] }[];
   class?: string;
 }
 const { cards, class: className = '' } = Astro.props;
@@ -19,6 +19,12 @@ const { cards, class: className = '' } = Astro.props;
         </span>
         <span class="row-arrow" aria-hidden="true">→</span>
       </a>
+      {c.sub && c.sub.length > 0 && (
+        <p class="row-sub">
+          <span>Ver también:</span>
+          {c.sub.map((s, i) => <>{i > 0 && ' · '}<a href={s.url}>{s.label}</a></>)}
+        </p>
+      )}
     </li>
   ))}
 </ul>

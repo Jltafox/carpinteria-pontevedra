@@ -33,7 +33,17 @@
         "alt": "Cocina blanca con isla y barra de madera oscura",
         "width": 1500,
         "height": 1000
-       }
+       },
+       "sub": [
+        {
+         "url": "/cocinas-a-medida/diseno/",
+         "label": "Diseño de cocinas a medida con render 3D"
+        },
+        {
+         "url": "/cocinas-a-medida/encimeras/",
+         "label": "Encimeras a medida"
+        }
+       ]
       },
       {
        "title": "Armarios y vestidores a medida",

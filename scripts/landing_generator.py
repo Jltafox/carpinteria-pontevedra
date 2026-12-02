@@ -114,6 +114,18 @@ def real_photos(node) -> None:
             real_photos(v)
 
 
+def home_sublinks(pages: list[dict]) -> None:
+    """En el listado de servicios de la home, cada servicio enlaza también a sus subpáginas (diseño, encimeras…).
+    Las páginas de zona (p. ej. Sanxenxo) no: esas van en «Zonas» del pie."""
+    home = next(p for p in pages if p["type"] == "home")
+    for s in home["sections"]:
+        for card in s.get("cards", []):
+            subs = sorted((p for p in pages if p["type"] == "subservice" and not p.get("zona")
+                           and p["route"].startswith(card["url"]) and p["route"] != card["url"]), key=lambda p: p["route"])
+            if subs:
+                card["sub"] = [{"url": p["route"], "label": p["title"].split(" | ")[0].split(":")[0]} for p in subs]
+
+
 def home_mosaic(page: dict) -> None:
     """Rellena «Trabajos realizados» con las fotos reales y lo coloca tras «Por qué elegir…»."""
     gallery = next((s for s in page["sections"] if s["kind"] == "gallery"), None)
@@ -684,6 +696,7 @@ def main() -> None:
 
     pages = build_pages()
     add_subpages(pages)
+    home_sublinks(pages)
     for page in pages:
         page["title"] = TITLES.get(page["route"], page["title"])
         renames = H2.get(page["route"], {})
