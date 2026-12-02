@@ -29,10 +29,10 @@
        "text": "Diseño con render, fabricación en taller propio y montaje por nuestro equipo.",
        "url": "/cocinas-a-medida/",
        "image": {
-        "src": "/img/cocinas-a-medida/portada.webp",
-        "alt": "Cocina a medida de madera",
-        "width": 900,
-        "height": 600
+        "src": "/img/trabajos/cocina-isla-barra-madera-oscura.webp",
+        "alt": "Cocina blanca con isla y barra de madera oscura",
+        "width": 1500,
+        "height": 1000
        }
       },
       {
@@ -40,10 +40,10 @@
        "text": "Armarios empotrados y vestidores a la medida exacta del hueco.",
        "url": "/armarios-a-medida/",
        "image": {
-        "src": "/img/armarios-a-medida/portada.webp",
-        "alt": "Armario empotrado a medida",
-        "width": 900,
-        "height": 600
+        "src": "/img/trabajos/armarios-empotrados-suelo-techo.webp",
+        "alt": "Armarios empotrados blancos de suelo a techo",
+        "width": 1500,
+        "height": 1000
        }
       },
       {
@@ -756,8 +756,8 @@
     }
    ],
    "hero_image": {
-    "src": "/img/home/portada.webp",
-    "alt": "Taller de carpintería con muebles de madera a medida",
+    "src": "/img/trabajos/cocina-isla-fregadero-negro.webp",
+    "alt": "Cocina con isla blanca y fregadero negro junto a un ventanal",
     "width": 1500,
     "height": 1000
    }
@@ -815,10 +815,10 @@
        "h3": "Encimeras de porcelánico, granito y Silestone",
        "text": "Trabajamos los materiales de encimera más demandados y te asesoramos según el uso: resistencia al calor, a las manchas y al rayado, y el mantenimiento que necesita cada uno.",
        "image": {
-        "src": "/img/cocinas-a-medida/encimeras-de-porcelanico-granito-y-silestone.webp",
-        "alt": "Encimeras de porcelánico, granito y Silestone",
-        "width": 900,
-        "height": 600
+        "src": "/img/trabajos/encimera-cocina-canto-madera.webp",
+        "alt": "Encimera de cocina clara con canto de madera",
+        "width": 1500,
+        "height": 1000
        },
        "url": "/cocinas-a-medida/encimeras/"
       },
@@ -1010,7 +1010,7 @@
       "serviceType": "Diseño, fabricación y montaje de cocinas a medida",
       "description": "Diseño, fabricación y montaje de cocinas a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
       "url": "https://{{dominio}}/cocinas-a-medida/",
-      "image": "https://{{dominio}}/img/cocinas-a-medida/portada.webp",
+      "image": "https://{{dominio}}/img/trabajos/cocina-isla-barra-madera-oscura.webp",
       "provider": {
        "@id": "https://{{dominio}}/#negocio"
       },
@@ -1486,8 +1486,8 @@
     }
    ],
    "hero_image": {
-    "src": "/img/cocinas-a-medida/portada.webp",
-    "alt": "Cocina a medida de madera",
+    "src": "/img/trabajos/cocina-isla-barra-madera-oscura.webp",
+    "alt": "Cocina blanca con isla y barra de madera oscura",
     "width": 1500,
     "height": 1000
    }
@@ -1693,10 +1693,10 @@
     }
    ],
    "hero_image": {
-    "src": "/img/cocinas-a-medida/encimeras-de-porcelanico-granito-y-silestone.webp",
-    "alt": "Encimera de cocina a medida",
-    "width": 900,
-    "height": 600
+    "src": "/img/trabajos/encimera-cocina-canto-madera.webp",
+    "alt": "Encimera de cocina clara con canto de madera",
+    "width": 1500,
+    "height": 1000
    },
    "jsonld": {
     "@context": "https://schema.org",
@@ -2030,7 +2030,7 @@
       "isRelatedTo": {
        "@id": "https://{{dominio}}/cocinas-a-medida/#servicio"
       },
-      "image": "https://{{dominio}}/img/cocinas-a-medida/encimeras-de-porcelanico-granito-y-silestone.webp"
+      "image": "https://{{dominio}}/img/trabajos/encimera-cocina-canto-madera.webp"
      },
      {
       "@type": "BreadcrumbList",
@@ -3040,7 +3040,7 @@
       "serviceType": "Fabricación e instalación de armarios empotrados y vestidores a medida",
       "description": "Fabricación e instalación de armarios empotrados y vestidores a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
       "url": "https://{{dominio}}/armarios-a-medida/",
-      "image": "https://{{dominio}}/img/armarios-a-medida/portada.webp",
+      "image": "https://{{dominio}}/img/trabajos/armarios-empotrados-suelo-techo.webp",
       "provider": {
        "@id": "https://{{dominio}}/#negocio"
       },
@@ -3497,8 +3497,8 @@
     }
    ],
    "hero_image": {
-    "src": "/img/armarios-a-medida/portada.webp",
-    "alt": "Armario empotrado a medida",
+    "src": "/img/trabajos/armarios-empotrados-suelo-techo.webp",
+    "alt": "Armarios empotrados blancos de suelo a techo",
     "width": 1500,
     "height": 1000
    }
@@ -4997,10 +4997,10 @@
            "text": "Diseño con render, fabricación en taller propio y montaje por nuestro equipo.",
            "url": "/cocinas-a-medida/",
            "image": {
-            "src": "/img/cocinas-a-medida/portada.webp",
-            "alt": "Cocina a medida de madera",
-            "width": 900,
-            "height": 600
+            "src": "/img/trabajos/cocina-isla-barra-madera-oscura.webp",
+            "alt": "Cocina blanca con isla y barra de madera oscura",
+            "width": 1500,
+            "height": 1000
            }
           }
          ]
@@ -6514,10 +6514,10 @@
        "text": "Diseño con render, fabricación en taller propio y montaje por nuestro equipo.",
        "url": "/cocinas-a-medida/",
        "image": {
-        "src": "/img/cocinas-a-medida/portada.webp",
-        "alt": "Cocina a medida de madera",
-        "width": 900,
-        "height": 600
+        "src": "/img/trabajos/cocina-isla-barra-madera-oscura.webp",
+        "alt": "Cocina blanca con isla y barra de madera oscura",
+        "width": 1500,
+        "height": 1000
        }
       },
       {
@@ -6525,10 +6525,10 @@
        "text": "Armarios empotrados y vestidores a la medida exacta del hueco.",
        "url": "/armarios-a-medida/",
        "image": {
-        "src": "/img/armarios-a-medida/portada.webp",
-        "alt": "Armario empotrado a medida",
-        "width": 900,
-        "height": 600
+        "src": "/img/trabajos/armarios-empotrados-suelo-techo.webp",
+        "alt": "Armarios empotrados blancos de suelo a techo",
+        "width": 1500,
+        "height": 1000
        }
       },
       {

@@ -83,6 +83,37 @@ TRABAJOS_HOME = [
 ]
 
 
+# Portadas con fotos reales (02/12/2026): sustituyen a la de IA en portada, tarjetas, miniaturas y schema.
+PORTADAS_REALES = {
+    "/img/cocinas-a-medida/portada.webp": ("/img/trabajos/cocina-isla-barra-madera-oscura.webp",
+                                           "Cocina blanca con isla y barra de madera oscura"),
+    "/img/armarios-a-medida/portada.webp": ("/img/trabajos/armarios-empotrados-suelo-techo.webp",
+                                            "Armarios empotrados blancos de suelo a techo"),
+    "/img/cocinas-a-medida/encimeras-de-porcelanico-granito-y-silestone.webp": (
+        "/img/trabajos/encimera-cocina-canto-madera.webp", "Encimera de cocina clara con canto de madera"),
+    "/img/home/portada.webp": ("/img/trabajos/cocina-isla-fregadero-negro.webp",
+                               "Cocina con isla blanca y fregadero negro junto a un ventanal"),
+}
+
+
+def real_photos(node) -> None:
+    """Cambia cada imagen de IA de PORTADAS_REALES por su foto real (también en el schema)."""
+    if isinstance(node, dict):
+        if node.get("src") in PORTADAS_REALES:
+            src, alt = PORTADAS_REALES[node["src"]]
+            node.update(src=src, alt=alt, width=1500, height=1000)
+        for k, v in node.items():
+            if isinstance(v, str) and v.startswith("https://{{dominio}}/img/"):
+                old = v.removeprefix("https://{{dominio}}")
+                if old in PORTADAS_REALES:
+                    node[k] = "https://{{dominio}}" + PORTADAS_REALES[old][0]
+            else:
+                real_photos(v)
+    elif isinstance(node, list):
+        for v in node:
+            real_photos(v)
+
+
 def home_mosaic(page: dict) -> None:
     """Rellena «Trabajos realizados» con las fotos reales y lo coloca tras «Por qué elegir…»."""
     gallery = next((s for s in page["sections"] if s["kind"] == "gallery"), None)
@@ -661,6 +692,7 @@ def main() -> None:
         add_links(page, ENLACES.get(page["route"], []))
         if page["type"] == "home":
             home_mosaic(page)
+        real_photos(page)
         if renames:  # un H2 de la tabla que ya no existe en la página: avisar en vez de ignorarlo
             print(f"⚠ {page['route']}: H2 sin coincidencia en la tabla: {', '.join(renames)}")
     areas = [p for p in pages if p["type"] == "service-area"]
