@@ -1,0 +1,6 @@
+Fotos reales del negocio (taller, montajes y trabajos terminados).
+
+- Deja aquí los originales comprimidos (JPG, PNG, WebP o HEIC).
+- No se suben a GitHub: solo este LEEME. La web usa las versiones optimizadas
+  que se generan en web/public/img/.
+- Estas fotos NO llevan la etiqueta «Imagen ilustrativa · IA».

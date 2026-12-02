@@ -20,3 +20,7 @@ ficha-google/
 
 # Documentos para el cliente (no son de la web)
 entregables/
+
+# Fotos reales del negocio: originales fuera del repositorio (la web usa las optimizadas)
+fotos-reales/*
+!fotos-reales/LEEME.txt
