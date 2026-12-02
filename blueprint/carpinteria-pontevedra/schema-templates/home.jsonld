@@ -42,11 +42,18 @@
             "Monday",
             "Tuesday",
             "Wednesday",
-            "Thursday",
-            "Friday"
+            "Thursday"
           ],
           "opens": "{{abre}}",
           "closes": "{{cierra}}"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday"
+          ],
+          "opens": "{{abre_viernes}}",
+          "closes": "{{cierra_viernes}}"
         }
       ],
       "areaServed": [

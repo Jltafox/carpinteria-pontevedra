@@ -5,12 +5,12 @@
       {"h3": "Taller propio", "text": "Fabricamos en nuestro taller de A Estrada, con la maquinaria necesaria para ajustarnos a cada proyecto."},
       {"h3": "Montadores propios", "text": "Nuestro equipo monta lo que fabricamos y resuelve los imprevistos de cada obra."},
       {"h3": "Diseño antes de fabricar", "text": "Te enseñamos el diseño y la valoración antes de empezar. En cocinas, el coste del diseño se descuenta si aceptas el proyecto."},
-      {"h3": "Plazos claros", "text": "Te llamamos en menos de 2 días, visitamos en 3–4 días laborables y te damos presupuesto en 3–4 días."}
+      {"h3": "Plazos claros", "text": "Te llamamos en menos de 24 horas, visitamos en 3–4 días laborables y te damos presupuesto en 3–4 días."}
     ],
     "where": "Trabajamos en todo el municipio de Pontevedra: el centro y el casco histórico, barrios como A Parda o Monteporreiro y parroquias como Lérez, Mourente, Salcedo, Campañó, Xeve o Lourizán. También en municipios cercanos como Vilaboa, Cerdedo-Cotobade, Campo Lameiro, Moraña, Caldas de Reis o Meis, y hasta Santiago de Compostela.",
     "faqs": [
       {"q": "¿Trabajáis en todo Pontevedra?", "a": "Sí: del centro y el casco histórico a barrios como A Parda o Monteporreiro y parroquias como Lérez, Mourente, Salcedo, Campañó, Xeve o Lourizán. También en municipios cercanos como Vilaboa, Caldas de Reis o Meis."},
-      {"q": "¿Cuánto tardáis en dar presupuesto?", "a": "Te llamamos en menos de 2 días, la visita es en 3–4 días laborables y el presupuesto llega en 3–4 días desde la visita o desde que nos envías los planos."},
+      {"q": "¿Cuánto tardáis en dar presupuesto?", "a": "Te llamamos en menos de 24 horas, la visita es en 3–4 días laborables y el presupuesto llega en 3–4 días desde la visita o desde que nos envías los planos."},
       {"q": "¿Fabricáis vosotros los muebles?", "a": "Sí, en nuestro taller de A Estrada, y el montaje lo hace nuestro propio equipo."},
       {"q": "¿Qué trabajos hacéis?", "a": "Cocinas, armarios y muebles a medida, rehabilitación de tejados, vigas y forjados de madera, carpintería exterior (porches, pérgolas, cobertizos y puertas) y suelos de madera."}
     ]
@@ -32,7 +32,7 @@
     }
   },
   "process": [
-    {"h3": "Te llamamos en menos de 2 días", "text": "Revisamos lo que nos cuentas y te llamamos para concretar el trabajo."},
+    {"h3": "Te llamamos en menos de 24 horas", "text": "Revisamos lo que nos cuentas y te llamamos para concretar el trabajo."},
     {"h3": "Visita y medición en 3–4 días laborables", "text": "Vamos a la vivienda, tomamos medidas y vemos el estado de lo que hay."},
     {"h3": "Diseño y presupuesto en 3–4 días", "text": "Desde la visita, o desde que nos envías planos, te entregamos el diseño y un presupuesto detallado."},
     {"h3": "Fabricación y montaje", "text": "Fabricamos en nuestro taller de A Estrada y lo monta nuestro propio equipo."}

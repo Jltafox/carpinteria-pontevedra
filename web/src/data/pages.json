@@ -117,7 +117,7 @@
       },
       {
        "h3": "Plazos claros",
-       "text": "Te llamamos en menos de 2 días, visitamos en 3–4 días laborables y te damos presupuesto en 3–4 días."
+       "text": "Te llamamos en menos de 24 horas, visitamos en 3–4 días laborables y te damos presupuesto en 3–4 días."
       }
      ]
     },
@@ -175,7 +175,7 @@
      "h2": "Cómo trabajamos y en qué plazos",
      "steps": [
       {
-       "h3": "Te llamamos en menos de 2 días",
+       "h3": "Te llamamos en menos de 24 horas",
        "text": "Revisamos lo que nos cuentas y te llamamos para concretar el trabajo."
       },
       {
@@ -221,7 +221,7 @@
       },
       {
        "q": "¿Cuánto tardáis en dar presupuesto?",
-       "a": "Te llamamos en menos de 2 días, la visita es en 3–4 días laborables y el presupuesto llega en 3–4 días desde la visita o desde que nos envías los planos."
+       "a": "Te llamamos en menos de 24 horas, la visita es en 3–4 días laborables y el presupuesto llega en 3–4 días desde la visita o desde que nos envías los planos."
       },
       {
        "q": "¿Fabricáis vosotros los muebles?",
@@ -278,11 +278,18 @@
          "Monday",
          "Tuesday",
          "Wednesday",
-         "Thursday",
-         "Friday"
+         "Thursday"
         ],
         "opens": "{{abre}}",
         "closes": "{{cierra}}"
+       },
+       {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+         "Friday"
+        ],
+        "opens": "{{abre_viernes}}",
+        "closes": "{{cierra_viernes}}"
        }
       ],
       "areaServed": [
@@ -682,7 +689,7 @@
         "name": "¿Cuánto tardáis en dar presupuesto?",
         "acceptedAnswer": {
          "@type": "Answer",
-         "text": "Te llamamos en menos de 2 días, la visita es en 3–4 días laborables y el presupuesto llega en 3–4 días desde la visita o desde que nos envías los planos."
+         "text": "Te llamamos en menos de 24 horas, la visita es en 3–4 días laborables y el presupuesto llega en 3–4 días desde la visita o desde que nos envías los planos."
         }
        },
        {
@@ -769,7 +776,7 @@
     "servicio": "cocinas-a-medida"
    },
    "title": "Cocinas a medida en Pontevedra | Taller propio",
-   "description": "Diseño, fabricación y montaje de cocinas a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
+   "description": "Diseño, fabricación y montaje de cocinas a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}",
    "h1": "Cocinas a medida",
    "lead": "Diseñamos tu cocina sobre plano, la fabricamos a medida en nuestro taller de A Estrada y la monta nuestro propio equipo. Desde la primera visita hasta el último ajuste hablas con las mismas personas.",
    "breadcrumbs": [
@@ -859,7 +866,7 @@
      "h2": "Cómo trabajamos y en qué plazos",
      "steps": [
       {
-       "h3": "Te llamamos en menos de 2 días",
+       "h3": "Te llamamos en menos de 24 horas",
        "text": "Revisamos lo que nos cuentas y te llamamos para concretar el trabajo."
       },
       {
@@ -969,7 +976,7 @@
       },
       {
        "q": "¿Cuánto se tarda en tener la cocina?",
-       "a": "Te llamamos en menos de 2 días, visitamos la vivienda en 3–4 días laborables y te entregamos el presupuesto en 3–4 días. El plazo de fabricación y montaje te lo confirmamos en el presupuesto, según el proyecto."
+       "a": "Te llamamos en menos de 24 horas, visitamos la vivienda en 3–4 días laborables y te entregamos el presupuesto en 3–4 días. El plazo de fabricación y montaje te lo confirmamos en el presupuesto, según el proyecto."
       },
       {
        "q": "¿Qué encimera me conviene?",
@@ -1008,7 +1015,7 @@
       "@id": "https://{{dominio}}/cocinas-a-medida/#servicio",
       "name": "Cocinas a medida",
       "serviceType": "Diseño, fabricación y montaje de cocinas a medida",
-      "description": "Diseño, fabricación y montaje de cocinas a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
+      "description": "Diseño, fabricación y montaje de cocinas a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}",
       "url": "https://{{dominio}}/cocinas-a-medida/",
       "image": "https://{{dominio}}/img/trabajos/cocina-isla-barra-madera-oscura.webp",
       "provider": {
@@ -1424,7 +1431,7 @@
         "name": "¿Cuánto se tarda en tener la cocina?",
         "acceptedAnswer": {
          "@type": "Answer",
-         "text": "Te llamamos en menos de 2 días, visitamos la vivienda en 3–4 días laborables y te entregamos el presupuesto en 3–4 días. El plazo de fabricación y montaje te lo confirmamos en el presupuesto, según el proyecto."
+         "text": "Te llamamos en menos de 24 horas, visitamos la vivienda en 3–4 días laborables y te entregamos el presupuesto en 3–4 días. El plazo de fabricación y montaje te lo confirmamos en el presupuesto, según el proyecto."
         }
        },
        {
@@ -2832,7 +2839,7 @@
     "servicio": "armarios-a-medida"
    },
    "title": "Armarios empotrados y vestidores a medida | Urexal",
-   "description": "Fabricación e instalación de armarios empotrados y vestidores a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
+   "description": "Fabricación e instalación de armarios empotrados y vestidores a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}",
    "h1": "Armarios y vestidores a medida",
    "lead": "Fabricamos armarios empotrados y vestidores a la medida exacta del hueco, con el interior pensado para lo que vas a guardar. Sin módulos estándar que dejan espacios perdidos.",
    "breadcrumbs": [
@@ -2910,7 +2917,7 @@
      "h2": "Cómo trabajamos y en qué plazos",
      "steps": [
       {
-       "h3": "Te llamamos en menos de 2 días",
+       "h3": "Te llamamos en menos de 24 horas",
        "text": "Revisamos lo que nos cuentas y te llamamos para concretar el trabajo."
       },
       {
@@ -3038,7 +3045,7 @@
       "@id": "https://{{dominio}}/armarios-a-medida/#servicio",
       "name": "Armarios y vestidores a medida",
       "serviceType": "Fabricación e instalación de armarios empotrados y vestidores a medida",
-      "description": "Fabricación e instalación de armarios empotrados y vestidores a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
+      "description": "Fabricación e instalación de armarios empotrados y vestidores a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}",
       "url": "https://{{dominio}}/armarios-a-medida/",
       "image": "https://{{dominio}}/img/trabajos/armarios-empotrados-suelo-techo.webp",
       "provider": {
@@ -3510,7 +3517,7 @@
     "servicio": "muebles-a-medida"
    },
    "title": "Muebles a medida en Pontevedra | Taller propio",
-   "description": "Diseño y fabricación de muebles de madera a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
+   "description": "Diseño y fabricación de muebles de madera a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}",
    "h1": "Muebles a medida",
    "lead": "Muebles de madera hechos para tu casa: librerías, salones, dormitorios, muebles de baño o mobiliario para tu local. Diseñamos contigo cada pieza y la fabricamos en nuestro taller.",
    "breadcrumbs": [
@@ -3588,7 +3595,7 @@
      "h2": "Cómo trabajamos y en qué plazos",
      "steps": [
       {
-       "h3": "Te llamamos en menos de 2 días",
+       "h3": "Te llamamos en menos de 24 horas",
        "text": "Revisamos lo que nos cuentas y te llamamos para concretar el trabajo."
       },
       {
@@ -3716,7 +3723,7 @@
       "@id": "https://{{dominio}}/muebles-a-medida/#servicio",
       "name": "Muebles a medida",
       "serviceType": "Diseño y fabricación de muebles de madera a medida",
-      "description": "Diseño y fabricación de muebles de madera a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
+      "description": "Diseño y fabricación de muebles de madera a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}",
       "url": "https://{{dominio}}/muebles-a-medida/",
       "image": "https://{{dominio}}/img/muebles-a-medida/portada.webp",
       "provider": {
@@ -4188,7 +4195,7 @@
     "servicio": "rehabilitacion-de-madera"
    },
    "title": "Rehabilitación de tejados, vigas y forjados de madera",
-   "description": "Rehabilitación de tejados, estructuras, vigas y forjados de madera con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
+   "description": "Rehabilitación de tejados, estructuras, vigas y forjados de madera con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}",
    "h1": "Rehabilitación de madera en viviendas",
    "lead": "Recuperamos tejados, vigas, armazones y forjados de madera en viviendas. Valoramos el estado real de la estructura y te proponemos qué se puede reparar y qué conviene sustituir.",
    "breadcrumbs": [
@@ -4266,7 +4273,7 @@
      "h2": "Cómo trabajamos y en qué plazos",
      "steps": [
       {
-       "h3": "Te llamamos en menos de 2 días",
+       "h3": "Te llamamos en menos de 24 horas",
        "text": "Revisamos lo que nos cuentas y te llamamos para concretar el trabajo."
       },
       {
@@ -4402,7 +4409,7 @@
       "@id": "https://{{dominio}}/rehabilitacion-de-madera/#servicio",
       "name": "Rehabilitación de madera en viviendas",
       "serviceType": "Rehabilitación de tejados, estructuras, vigas y forjados de madera",
-      "description": "Rehabilitación de tejados, estructuras, vigas y forjados de madera con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
+      "description": "Rehabilitación de tejados, estructuras, vigas y forjados de madera con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}",
       "url": "https://{{dominio}}/rehabilitacion-de-madera/",
       "image": "https://{{dominio}}/img/rehabilitacion-de-madera/portada.webp",
       "provider": {
@@ -5161,7 +5168,7 @@
     "servicio": "carpinteria-exterior"
    },
    "title": "Carpintería exterior de madera | Porches y pérgolas",
-   "description": "Porches, pérgolas, cobertizos y puertas exteriores de madera con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
+   "description": "Porches, pérgolas, cobertizos y puertas exteriores de madera con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}",
    "h1": "Carpintería exterior de madera",
    "lead": "Porches, pérgolas, cobertizos y puertas de madera hechos a medida y pensados para el clima gallego: lluvia, humedad y viento.",
    "breadcrumbs": [
@@ -5239,7 +5246,7 @@
      "h2": "Cómo trabajamos y en qué plazos",
      "steps": [
       {
-       "h3": "Te llamamos en menos de 2 días",
+       "h3": "Te llamamos en menos de 24 horas",
        "text": "Revisamos lo que nos cuentas y te llamamos para concretar el trabajo."
       },
       {
@@ -5367,7 +5374,7 @@
       "@id": "https://{{dominio}}/carpinteria-exterior/#servicio",
       "name": "Carpintería exterior de madera",
       "serviceType": "Porches, pérgolas, cobertizos y puertas exteriores de madera",
-      "description": "Porches, pérgolas, cobertizos y puertas exteriores de madera con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
+      "description": "Porches, pérgolas, cobertizos y puertas exteriores de madera con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}",
       "url": "https://{{dominio}}/carpinteria-exterior/",
       "image": "https://{{dominio}}/img/carpinteria-exterior/portada.webp",
       "provider": {
@@ -5839,7 +5846,7 @@
     "servicio": "suelos-de-madera"
    },
    "title": "Suelos de madera: tarima, parquet y pulido | Urexal",
-   "description": "Instalación, pulido y barnizado de suelos de madera con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
+   "description": "Instalación, pulido y barnizado de suelos de madera con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}",
    "h1": "Suelos de madera",
    "lead": "Instalamos, pulimos y barnizamos suelos de madera: tarima, parquet, escaleras y rodapiés, en viviendas nuevas y en reformas.",
    "breadcrumbs": [
@@ -5907,7 +5914,7 @@
      "h2": "Cómo trabajamos y en qué plazos",
      "steps": [
       {
-       "h3": "Te llamamos en menos de 2 días",
+       "h3": "Te llamamos en menos de 24 horas",
        "text": "Revisamos lo que nos cuentas y te llamamos para concretar el trabajo."
       },
       {
@@ -6031,7 +6038,7 @@
       "@id": "https://{{dominio}}/suelos-de-madera/#servicio",
       "name": "Suelos de madera",
       "serviceType": "Instalación, pulido y barnizado de suelos de madera",
-      "description": "Instalación, pulido y barnizado de suelos de madera con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 2 días. Presupuesto: {{telefono}}",
+      "description": "Instalación, pulido y barnizado de suelos de madera con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}",
       "url": "https://{{dominio}}/suelos-de-madera/",
       "image": "https://{{dominio}}/img/suelos-de-madera/portada.webp",
       "provider": {
@@ -6771,7 +6778,7 @@
    "type": "presupuesto",
    "params": {},
    "title": "Pide presupuesto | Carpintería Urexal",
-   "description": "Cuéntanos tu proyecto y te llamamos en menos de 2 días. Visita en 3–4 días laborables y presupuesto en 3–4 días.",
+   "description": "Cuéntanos tu proyecto y te llamamos en menos de 24 horas. Visita en 3–4 días laborables y presupuesto en 3–4 días.",
    "h1": "Pide presupuesto",
    "lead": "",
    "breadcrumbs": [

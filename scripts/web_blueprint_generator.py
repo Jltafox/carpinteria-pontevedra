@@ -239,8 +239,10 @@ def schema_templates() -> dict[str, dict]:
                          "addressLocality": "{{localidad}}", "addressRegion": "{{provincia}}", "addressCountry": "ES"},
              "geo": {"@type": "GeoCoordinates", "latitude": "{{lat}}", "longitude": "{{lng}}"},
              "openingHoursSpecification": [{"@type": "OpeningHoursSpecification",
-                                            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-                                            "opens": "{{abre}}", "closes": "{{cierra}}"}],
+                                            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+                                            "opens": "{{abre}}", "closes": "{{cierra}}"},
+                                           {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday"],
+                                            "opens": "{{abre_viernes}}", "closes": "{{cierra_viernes}}"}],
              "areaServed": area_served(),
              "hasMap": "{{gbp_url}}", "sameAs": ["{{gbp_url}}"],
              "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Servicios de carpintería", "itemListElement": [
@@ -291,7 +293,7 @@ def schema_templates() -> dict[str, dict]:
 SAMPLE = {"dominio": "ejemplo.es", "marca": "Carpintería Ejemplo", "telefono": "+34 600 000 000",
           "email": "hola@ejemplo.es", "imagen_url": "https://ejemplo.es/img.jpg", "logo_url": "https://ejemplo.es/logo.png",
           "meta_description": "Descripción", "calle": "Rúa Ejemplo 1", "cp": "36001", "localidad": "Pontevedra",
-          "provincia": "Pontevedra", "lat": "42.43", "lng": "-8.64", "abre": "09:00", "cierra": "19:00",
+          "provincia": "Pontevedra", "lat": "42.43", "lng": "-8.64", "abre": "09:00", "cierra": "19:00", "abre_viernes": "10:00", "cierra_viernes": "14:00",
           "gbp_url": "https://maps.google.com/?cid=1", "servicio": "Cocinas a medida", "servicio_slug": "cocinas-a-medida",
           "servicio_tipo": "Cocinas", "zona": "Pontevedra", "zona_slug": "pontevedra", "subservicio": "Encimeras",
           "pregunta": "¿Cuánto cuesta?", "respuesta": "Depende."}

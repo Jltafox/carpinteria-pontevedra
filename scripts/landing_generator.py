@@ -34,7 +34,7 @@ MAX_COMBOS = 50
 BUSINESS_TEMPLATE = {
     "marca": "", "dominio": "", "telefono": "", "telefono_visible": "", "whatsapp": "", "email": "",
     "calle": "", "cp": "", "localidad": "", "provincia": "", "lat": "", "lng": "",
-    "abre": "", "cierra": "", "horario_texto": "", "gbp_url": "", "maps_embed_url": "", "logo_url": "", "imagen_url": "",
+    "abre": "", "cierra": "", "abre_viernes": "", "cierra_viernes": "", "horario_texto": "", "gbp_url": "", "maps_embed_url": "", "logo_url": "", "imagen_url": "",
     "form_endpoint": "", "ga_id": "", "titular_legal": "", "nif": "", "domicilio_legal": "", "datos_registrales": "", "empresa_ejecutora": "", "ejecutora_nif": "", "ejecutora_domicilio": "",
     "indexable": False,  # la web no se indexa ni rastrea hasta ponerlo a true a propósito
     "publicar_precios": False, "proyectos": [], "testimonios": [],
@@ -281,7 +281,7 @@ def build_pages() -> list[dict]:
         copy = services_copy[s["slug"]]
         url = bp.pillar(s["slug"])
         description = (f'{s["service_type"]} con taller propio en A Estrada y montaje por nuestro equipo. '
-                       "Te llamamos en menos de 2 días. Presupuesto: {{telefono}}")
+                       "Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}")
         coverage_text = ("También trabajamos en el resto de nuestra zona: A Estrada, Caldas de Reis, Padrón, "
                          "Vilagarcía de Arousa, Cambados, Sanxenxo, Lalín, Silleda y otros municipios entre "
                          "Pontevedra y Santiago.")
@@ -382,7 +382,7 @@ def build_pages() -> list[dict]:
 
     # Páginas fijas (el contenido está en sus .astro; aquí solo meta, breadcrumbs y schema)
     fixed = [("/presupuesto/", "presupuesto", "Pide presupuesto de carpintería | {{marca}}",
-              "Cuéntanos tu proyecto y te llamamos en menos de 2 días. Visita en 3–4 días laborables y presupuesto en 3–4 días."),
+              "Cuéntanos tu proyecto y te llamamos en menos de 24 horas. Visita en 3–4 días laborables y presupuesto en 3–4 días."),
              ("/proyectos/", "proyectos", "Trabajos realizados | {{marca}}",
               "Cocinas, armarios, muebles, rehabilitaciones y carpintería exterior hechos por nuestro equipo."),
              ("/sobre-nosotros/", "sobre-nosotros", "Quiénes somos | {{marca}}",
