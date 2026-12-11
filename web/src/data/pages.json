@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02",
+ "generado": "2026-12-11",
  "aviso": "Generado por scripts/landing_generator.py: no editar a mano.",
  "pages": [
   {
@@ -65,7 +65,13 @@
         "alt": "Mueble de madera a medida",
         "width": 900,
         "height": 600
-       }
+       },
+       "sub": [
+        {
+         "url": "/muebles-a-medida/banos/",
+         "label": "Muebles de baño a medida"
+        }
+       ]
       },
       {
        "title": "Rehabilitación de madera en viviendas",
@@ -3576,7 +3582,8 @@
         "alt": "Muebles de baño a medida",
         "width": 900,
         "height": 600
-       }
+       },
+       "url": "/muebles-a-medida/banos/"
       },
       {
        "h3": "Recibidores y zapateros",
@@ -4077,7 +4084,9 @@
          "@type": "Offer",
          "itemOffered": {
           "@type": "Service",
-          "name": "Muebles de baño a medida"
+          "name": "Muebles de baño a medida",
+          "@id": "https://{{dominio}}/muebles-a-medida/banos/#servicio",
+          "url": "https://{{dominio}}/muebles-a-medida/banos/"
          }
         },
         {
@@ -4196,6 +4205,614 @@
     "alt": "Mueble de madera a medida",
     "width": 1500,
     "height": 1000
+   }
+  },
+  {
+   "route": "/muebles-a-medida/banos/",
+   "type": "subservice",
+   "params": {
+    "servicio": "muebles-a-medida",
+    "sub": "banos"
+   },
+   "title": "Muebles de baño a medida | Carpintería Urexal",
+   "description": "Diseñamos muebles y encimeras de baño a medida para aprovechar cada rincón. Elige materiales, acabados y distribución. Pide presupuesto sin compromiso.",
+   "h1": "Muebles y encimeras de baño a medida",
+   "lead": [
+    {
+     "b": "Diseñamos muebles para que disfrutes de un baño bonito, cómodo y en el que cada cosa tenga su sitio."
+    }
+   ],
+   "intro": [
+    "¿No encuentras un mueble de baño que encaje con las dimensiones que buscas? ¿Necesitas más espacio de almacenamiento o solo quieres darle un lavado de cara?",
+    "En Carpintería Urexal diseñamos y fabricamos muebles de baño a medida pensando en tus necesidades, tus gustos y el uso que haces del espacio cada día. Tú eliges los materiales, los colores, los acabados y la distribución. Y nosotros nos encargamos de dar forma a tus ideas."
+   ],
+   "breadcrumbs": [
+    {
+     "name": "Inicio",
+     "url": "/"
+    },
+    {
+     "name": "Muebles a medida",
+     "url": "/muebles-a-medida/"
+    },
+    {
+     "name": "Muebles de baño",
+     "url": "/muebles-a-medida/banos/"
+    }
+   ],
+   "cta": {
+    "servicio": "muebles-a-medida",
+    "label": "Diseña tus muebles de baño con nosotros"
+   },
+   "sections": [
+    {
+     "kind": "rich",
+     "h2": "Muebles a medida para baños que aprovechan cada centímetro",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Cuando buscas muebles en una tienda o en un catálogo de productos fabricados en serie, puede pasar que no encuentres las medidas, el estilo o la distribución que necesitas. Y a veces esos pocos centímetros de diferencia hacen que pierdas un espacio de almacenamiento muy valioso o que el día a día sea un poco más incómodo."
+      },
+      {
+       "type": "p",
+       "text": "Con los muebles hechos a medida aprovechas al máximo el espacio disponible, desde ese pequeño hueco junto al lavabo hasta toda una pared."
+      },
+      {
+       "type": "p",
+       "text": "Descubre todas las posibilidades:"
+      },
+      {
+       "type": "ul",
+       "items": [
+        {
+         "lead": "Muebles de lavabo",
+         "text": "con puertas, cajones o compartimentos interiores personalizados para que guardes tus cosas con total comodidad."
+        },
+        {
+         "lead": "Muebles de baño suspendidos",
+         "text": "dejan libre el suelo, facilitan la limpieza y aportan ligereza visual al conjunto."
+        },
+        {
+         "lead": "Muebles de baño con patas",
+         "text": "una opción interesante que se adapta tanto a ambientes clásicos como modernos."
+        },
+        {
+         "lead": "Armarios y muebles auxiliares",
+         "text": "columnas, estanterías y otras soluciones de almacenamiento que aprovechan la altura de la estancia."
+        },
+        {
+         "lead": "Muebles de baño sin lavabo",
+         "text": "ideales para completar el mobiliario y ganar espacio para guardar toallas y accesorios."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Podemos combinar varias piezas en un mismo proyecto para crear un baño a medida en el que todo encaje, tanto en estética como en funcionalidad."
+      }
+     ]
+    },
+    {
+     "kind": "items",
+     "h2": "Encimeras de baño a medida: mucho más que una superficie de apoyo",
+     "intro": [
+      {
+       "type": "p",
+       "text": "La encimera, el lavabo y el espejo suelen ser los grandes protagonistas del baño. Y elegir bien sus dimensiones, materiales y acabados marca la diferencia en el resultado final."
+      },
+      {
+       "type": "p",
+       "text": "En Carpintería Urexal también diseñamos encimeras de baño a medida, teniendo en cuenta el ancho, el fondo, el tipo de lavabo y la ubicación de la grifería."
+      }
+     ],
+     "items": [
+      {
+       "h3": "Encimeras de madera para baño a medida",
+       "text": "Si te gusta la calidez de la madera natural, una encimera de este material crea un ambiente mucho más acogedor. Desde las tonalidades claras hasta las maderas más oscuras, cada pieza tiene una personalidad especial.",
+       "more": [
+        "Las encimeras de madera maciza, por ejemplo, destacan por sus vetas y su aspecto único y original. Eso sí, al tratarse de una zona expuesta a la humedad, es fundamental elegir una madera adecuada, protegerla con un buen acabado y mantener la superficie en buenas condiciones."
+       ]
+      },
+      {
+       "h3": "Encimeras de baño con lavabo integrado",
+       "text": "En este tipo de diseño, la encimera y el lavabo se integran en un mismo conjunto, ofreciendo una estética uniforme y facilitando la limpieza.",
+       "more": [
+        "Materiales como el solid surface permiten conseguir superficies continuas y personalizadas, con pocas juntas visibles. Si quieres un baño moderno de líneas sencillas, pueden ser una opción especialmente interesante."
+       ]
+      },
+      {
+       "h3": "Encimeras a medida para lavabos sobrepuestos",
+       "text": "Si prefieres un lavabo sobre encimera, puedes jugar con el contraste entre materiales, formas y colores para darle más personalidad al baño.",
+       "more": [
+        "Además, esta configuración ofrece diferentes opciones de diseño, tanto si quieres colocar la encimera sobre un mueble como si prefieres una estructura suspendida."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "rich",
+     "h2": "Elige muebles de baño personalizados y define hasta el último detalle",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Una de las grandes ventajas de crear un mueble personalizado es que no tienes que renunciar a lo que te gusta para adaptarte a un producto estándar."
+      },
+      {
+       "type": "p",
+       "text": "¿Prefieres los baños rústicos con acabados en madera natural o te identificas más con un estilo moderno y minimalista?"
+      },
+      {
+       "type": "p",
+       "text": "Nuestro objetivo es conseguir un mueble de baño que se adapte perfectamente a tu espacio y que te resulte fácil de utilizar y mantener durante muchos años. Por eso, durante el diseño valoramos contigo todos los detalles:"
+      },
+      {
+       "type": "ul",
+       "items": [
+        {
+         "lead": "Materiales",
+         "text": "madera maciza o tableros de alta calidad adecuados para las condiciones de humedad del baño, para garantizar su durabilidad."
+        },
+        {
+         "lead": "Colores y acabados",
+         "text": "con una amplia variedad de posibilidades, desde tonos naturales hasta superficies lacadas, en el color que mejor combine con tu baño."
+        },
+        {
+         "lead": "Dimensiones",
+         "text": "definimos el ancho, el alto y el fondo de cada mueble, para aprovechar esos cm que un modelo estándar podría dejar libres."
+        },
+        {
+         "lead": "Distribución interior",
+         "text": "cajones, puertas, baldas y compartimentos que se adaptan a tus hábitos."
+        },
+        {
+         "lead": "Complementos",
+         "text": "estudiamos la combinación del mobiliario con la grifería, los espejos y los demás elementos de la estancia."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "rich",
+     "h2": "¿Cuál es el precio de un mueble de baño a medida?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Los muebles de baño fabricados a medida no tienen un precio fijo, ya que cada diseño es único. El presupuesto dependerá principalmente del tamaño del mobiliario, la calidad y el tipo de materiales elegidos, los acabados, los herrajes y la complejidad de la fabricación y la instalación."
+      },
+      {
+       "type": "p",
+       "text": "También influirá si necesitas un único mueble de lavabo o un conjunto completo de muebles de baño con encimera y elementos auxiliares."
+      },
+      {
+       "type": "p",
+       "text": "Cuéntanos qué tienes en mente, qué medidas tiene tu baño y cuánto te gustaría invertir. Te mostraremos las opciones disponibles para que elijas la solución que más encaje con lo que buscas y con tu presupuesto."
+      },
+      {
+       "type": "cta",
+       "label": "Pídenos presupuesto para tus muebles de baño"
+      }
+     ]
+    },
+    {
+     "kind": "rich",
+     "h2": "Del diseño a la instalación: así creamos tus muebles de baño",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Queremos que disfrutes del proceso de elegir un mueble, imaginar cómo quedará y verlo instalado en tu casa, sin que tengas que preocuparte por nada."
+      },
+      {
+       "type": "p",
+       "text": "En Carpintería Urexal ponemos toda la experiencia de nuestro equipo de profesionales al servicio de tu proyecto:"
+      },
+      {
+       "type": "ul",
+       "items": [
+        {
+         "lead": "Escuchamos tus ideas",
+         "text": "puedes enseñarnos fotografías, bocetos o ejemplos de muebles que te gusten."
+        },
+        {
+         "lead": "Tomamos las medidas",
+         "text": "estudiamos las características del baño y las posibilidades de distribución."
+        },
+        {
+         "lead": "Diseñamos tu mobiliario",
+         "text": "definimos contigo los materiales, los acabados y la organización interior."
+        },
+        {
+         "lead": "Fabricamos e instalamos",
+         "text": "desde nuestro taller de A Estrada damos forma al diseño y nos encargamos del montaje."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Además, hay algo que nos define durante todo el proceso: te ofrecemos una atención al cliente cercana y profesional para resolver tus dudas y ayudarte a tomar las mejores decisiones."
+      }
+     ]
+    }
+   ],
+   "cta_final": {
+    "h2": "¿Empezamos a diseñar tu nuevo baño?",
+    "paragraphs": [
+     "Imagina empezar cada mañana en un baño acogedor que te invite a disfrutar de tus pequeños rituales diarios con todo lo que necesitas a mano y un orden que te transmita calma y bienestar.",
+     "Puedes dejar de imaginar: no necesitas tener un baño grande ni hacer una reforma integral para conseguirlo. Incluso los baños pequeños ofrecen muchas posibilidades cuando el mobiliario está bien diseñado.",
+     "Si llevas tiempo buscando el mueble perfecto y ninguno termina de convencerte, quizá sea el momento de diseñar el tuyo. En Carpintería Urexal realizamos trabajos de carpintería a medida en toda la provincia de Pontevedra y en Santiago de Compostela."
+    ],
+    "label": "Quiero diseñar mi mueble de baño a medida"
+   },
+   "links": [
+    {
+     "url": "/muebles-a-medida/",
+     "label": "Muebles a medida"
+    }
+   ],
+   "hero_image": {
+    "src": "/img/muebles-a-medida/muebles-de-bano-a-medida.webp",
+    "alt": "Mueble de baño a medida de madera",
+    "width": 900,
+    "height": 600
+   },
+   "jsonld": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://{{dominio}}/muebles-a-medida/banos/#servicio",
+      "name": "Muebles de baño a medida",
+      "serviceType": "Muebles de baño a medida",
+      "description": "Diseñamos muebles y encimeras de baño a medida para aprovechar cada rincón. Elige materiales, acabados y distribución. Pide presupuesto sin compromiso.",
+      "url": "https://{{dominio}}/muebles-a-medida/banos/",
+      "provider": {
+       "@id": "https://{{dominio}}/#negocio"
+      },
+      "areaServed": [
+       {
+        "@type": "GeoCircle",
+        "name": "Radio de 33 km desde el taller de A Estrada",
+        "geoMidpoint": {
+         "@type": "GeoCoordinates",
+         "latitude": 42.681,
+         "longitude": -8.436
+        },
+        "geoRadius": 33000
+       },
+       {
+        "@type": "City",
+        "name": "A Estrada",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Boqueixón",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de A Coruña"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Vedra",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de A Coruña"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Rois",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de A Coruña"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Brión",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de A Coruña"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Teo",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de A Coruña"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Santiago de Compostela",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de A Coruña"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Ames",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de A Coruña"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Oroso",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de A Coruña"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Cuntis",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Forcarei",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Cerdedo-Cotobade",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Caldas de Reis",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Campo Lameiro",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Moraña",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Portas",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Pontevedra",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Valga",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Pontecesures",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Padrón",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de A Coruña"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Dodro",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de A Coruña"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Catoira",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Vilagarcía de Arousa",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Ribadumia",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Meis",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Vilanova de Arousa",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Boiro",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de A Coruña"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "A Illa de Arousa",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Cambados",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Meaño",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Vilaboa",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "O Grove",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Sanxenxo",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Ribeira",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de A Coruña"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Silleda",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Vila de Cruces",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Dozón",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       },
+       {
+        "@type": "City",
+        "name": "Lalín",
+        "containedInPlace": {
+         "@type": "AdministrativeArea",
+         "name": "Provincia de Pontevedra"
+        }
+       }
+      ],
+      "isRelatedTo": {
+       "@id": "https://{{dominio}}/muebles-a-medida/#servicio"
+      },
+      "image": "https://{{dominio}}/img/muebles-a-medida/muebles-de-bano-a-medida.webp"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://{{dominio}}/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Muebles a medida",
+        "item": "https://{{dominio}}/muebles-a-medida/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Muebles de baño",
+        "item": "https://{{dominio}}/muebles-a-medida/banos/"
+       }
+      ]
+     }
+    ]
    }
   },
   {

@@ -170,10 +170,16 @@ def section(h2: str, body: list[dict]) -> dict:
 def convert(path: Path) -> dict:
     ps = paragraphs(path)
     h1 = next((clean(p["text"]) for p in ps if p["level"] == 1), "")
-    head, chunks = [], []
-    note = False
+    head, chunks, meta = [], [], {}
+    note, seen_h1 = False, False
     for p in ps:
         if p["level"] == 1:
+            seen_h1 = True
+            continue
+        if not seen_h1:  # antes del H1: ficha de la página (URL, meta title, meta descripción), no es texto
+            m = re.match(r"^\**\s*(URL|Meta\s*title|Meta\s*descripci[oó]n)\s*\**\s*:\s*(.+)$", p["text"], re.I)
+            if m:
+                meta[re.sub(r"\s+", " ", m.group(1).lower())] = m.group(2).strip()
             continue
         if note or p["text"].startswith("["):  # nota del redactor entre corchetes: se omite entera
             note = not p["text"].rstrip().endswith("]")
@@ -194,6 +200,7 @@ def convert(path: Path) -> dict:
         "cta_label": next((b["label"] for b in intro if b["type"] == "cta"), None),
         "sections": [],
         "cta_final": None,
+        "meta": meta,
     }
     for i, c in enumerate(chunks):
         blocks = blocks_of(c["body"])
@@ -210,9 +217,9 @@ def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("docx", type=Path)
-    ap.add_argument("--ruta", required=True, help="/servicio/slug/")
-    ap.add_argument("--title", required=True)
-    ap.add_argument("--description", required=True)
+    ap.add_argument("--ruta", help="/servicio/slug/ (si falta, la línea «URL:» del documento)")
+    ap.add_argument("--title", help="si falta, la línea «Meta title:» del documento")
+    ap.add_argument("--description", help="si falta, la línea «Meta descripción:» del documento")
     ap.add_argument("--miga", required=True, help="nombre corto en las migas de pan")
     ap.add_argument("--item-padre", help="subservicio del pilar que enlazará a esta página")
     ap.add_argument("--hero", help="imagen de portada (/img/...)")
@@ -221,13 +228,20 @@ def main() -> None:
     ap.add_argument("--enlace-padre", help="H2 de la sección de enlaces del pilar donde añadir esta página")
     args = ap.parse_args()
 
+    converted = convert(args.docx)
+    meta = converted.pop("meta")
+    args.ruta = args.ruta or meta.get("url")
+    args.title = args.title or meta.get("meta title")
+    args.description = args.description or meta.get("meta descripción") or meta.get("meta descripcion")
+    if not (args.ruta and args.title and args.description):
+        sys.exit("✗ Faltan URL, title o description: pásalos como argumentos o en las líneas previas al H1")
     parts = args.ruta.strip("/").split("/")
     if len(parts) != 2:
         sys.exit("✗ La ruta debe ser /servicio/slug/")
     page = {"ruta": f"/{parts[0]}/{parts[1]}/", "servicio": parts[0], "slug": parts[1], "title": args.title,
             "description": args.description, "miga": args.miga, "item_padre": args.item_padre,
             "hero": args.hero, "hero_alt": args.hero_alt, "zona": args.zona, "enlace_padre": args.enlace_padre,
-            **convert(args.docx)}
+            **converted}
     OUT.mkdir(parents=True, exist_ok=True)
     target = OUT / f"{parts[0]}__{parts[1]}.json"
     if target.exists():  # los enlaces internos se deciden aparte: no se pierden al reconvertir
