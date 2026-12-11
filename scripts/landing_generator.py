@@ -64,6 +64,9 @@ TITLES = {
 # Enlaces internos en el texto de páginas generadas (14/11/2026): {ruta: [{texto, contexto, url}]}.
 # El texto no cambia: solo se convierte en enlace la primera aparición de «texto» dentro de «contexto».
 ENLACES = {
+    "/muebles-a-medida/": [
+        {"texto": "muebles de baño", "contexto": "dormitorios, muebles de baño o mobiliario", "url": "/muebles-a-medida/banos/"},
+    ],
     "/": [
         {"texto": "cocinas", "contexto": "Carpintería en Pontevedra: cocinas, armarios", "url": "/cocinas-a-medida/"},
         {"texto": "el coste del diseño", "contexto": "En cocinas, el coste del diseño se descuenta", "url": "/cocinas-a-medida/diseno/"},
@@ -559,6 +562,8 @@ def add_links(page: dict, links: list[dict]) -> None:
         yield page, "lead"
         for k in range(len(page.get("intro", []))):
             yield page["intro"], k
+        for k in range(len((page.get("cta_final") or {}).get("paragraphs", []))):
+            yield page["cta_final"]["paragraphs"], k
         for s in page["sections"]:
             if s["kind"] == "faq":
                 continue  # las respuestas van también al schema FAQPage, en texto plano

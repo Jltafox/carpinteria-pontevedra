@@ -40,7 +40,7 @@ const eyebrow = parent ? parent : page.type === 'hub' ? 'Carpintería de madera 
   <section class="cta-final">
     <div class="wrap">
       <h2>{page.cta_final?.h2 || '¿Hablamos de tu proyecto?'}</h2>
-      {(page.cta_final?.paragraphs || ['Te llamamos en menos de 24 horas y visitamos tu vivienda en 3–4 días laborables.']).map((p: string) => <p>{fill(p)}</p>)}
+      {(page.cta_final?.paragraphs || ['Te llamamos en menos de 24 horas y visitamos tu vivienda en 3–4 días laborables.']).map((p: any) => <p><Inline text={p} /></p>)}
       <CtaButtons servicio={page.cta?.servicio} zona={page.cta?.zona} label={page.cta_final?.label} />
     </div>
   </section>

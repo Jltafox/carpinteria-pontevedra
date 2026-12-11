@@ -3535,7 +3535,14 @@
    "title": "Muebles a medida en Pontevedra | Taller propio",
    "description": "Diseño y fabricación de muebles de madera a medida con taller propio en A Estrada y montaje por nuestro equipo. Te llamamos en menos de 24 horas. Presupuesto: {{telefono}}",
    "h1": "Muebles a medida",
-   "lead": "Muebles de madera hechos para tu casa: librerías, salones, dormitorios, muebles de baño o mobiliario para tu local. Diseñamos contigo cada pieza y la fabricamos en nuestro taller.",
+   "lead": [
+    "Muebles de madera hechos para tu casa: librerías, salones, dormitorios, ",
+    {
+     "a": "muebles de baño",
+     "href": "/muebles-a-medida/banos/"
+    },
+    " o mobiliario para tu local. Diseñamos contigo cada pieza y la fabricamos en nuestro taller."
+   ],
    "breadcrumbs": [
     {
      "name": "Inicio",
@@ -4255,7 +4262,14 @@
       },
       {
        "type": "p",
-       "text": "Con los muebles hechos a medida aprovechas al máximo el espacio disponible, desde ese pequeño hueco junto al lavabo hasta toda una pared."
+       "text": [
+        "Con los ",
+        {
+         "a": "muebles hechos a medida",
+         "href": "/muebles-a-medida/"
+        },
+        " aprovechas al máximo el espacio disponible, desde ese pequeño hueco junto al lavabo hasta toda una pared."
+       ]
       },
       {
        "type": "p",
@@ -4423,7 +4437,14 @@
         },
         {
          "lead": "Fabricamos e instalamos",
-         "text": "desde nuestro taller de A Estrada damos forma al diseño y nos encargamos del montaje."
+         "text": [
+          "desde ",
+          {
+           "a": "nuestro taller de A Estrada",
+           "href": "/sobre-nosotros/"
+          },
+          " damos forma al diseño y nos encargamos del montaje."
+         ]
         }
        ]
       },
@@ -4439,7 +4460,19 @@
     "paragraphs": [
      "Imagina empezar cada mañana en un baño acogedor que te invite a disfrutar de tus pequeños rituales diarios con todo lo que necesitas a mano y un orden que te transmita calma y bienestar.",
      "Puedes dejar de imaginar: no necesitas tener un baño grande ni hacer una reforma integral para conseguirlo. Incluso los baños pequeños ofrecen muchas posibilidades cuando el mobiliario está bien diseñado.",
-     "Si llevas tiempo buscando el mueble perfecto y ninguno termina de convencerte, quizá sea el momento de diseñar el tuyo. En Carpintería Urexal realizamos trabajos de carpintería a medida en toda la provincia de Pontevedra y en Santiago de Compostela."
+     [
+      "Si llevas tiempo buscando el mueble perfecto y ninguno termina de convencerte, quizá sea el momento de diseñar el tuyo. En Carpintería Urexal realizamos trabajos de ",
+      {
+       "a": "carpintería a medida",
+       "href": "/"
+      },
+      " en toda la provincia de Pontevedra y en ",
+      {
+       "a": "Santiago de Compostela",
+       "href": "/santiago-de-compostela/"
+      },
+      "."
+     ]
     ],
     "label": "Quiero diseñar mi mueble de baño a medida"
    },

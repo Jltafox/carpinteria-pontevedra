@@ -219,5 +219,26 @@
    "Si llevas tiempo buscando el mueble perfecto y ninguno termina de convencerte, quizá sea el momento de diseñar el tuyo. En Carpintería Urexal realizamos trabajos de carpintería a medida en toda la provincia de Pontevedra y en Santiago de Compostela."
   ],
   "label": "Quiero diseñar mi mueble de baño a medida"
- }
+ },
+ "enlaces": [
+  {
+   "texto": "muebles hechos a medida",
+   "contexto": "Con los muebles hechos a medida aprovechas",
+   "url": "/muebles-a-medida/"
+  },
+  {
+   "texto": "nuestro taller de A Estrada",
+   "url": "/sobre-nosotros/"
+  },
+  {
+   "texto": "carpintería a medida",
+   "contexto": "trabajos de carpintería a medida en toda la provincia",
+   "url": "/"
+  },
+  {
+   "texto": "Santiago de Compostela",
+   "contexto": "y en Santiago de Compostela",
+   "url": "/santiago-de-compostela/"
+  }
+ ]
 }

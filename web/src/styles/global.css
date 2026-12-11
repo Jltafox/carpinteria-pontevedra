@@ -302,3 +302,7 @@ code { font-size: 0.85em; }
 .row-sub span { margin-right: 4px; }
 .row-sub a { color: var(--ink); }
 @media (max-width: 600px) { .row-sub { margin-left: calc(84px + 14px); } }
+
+/* Enlaces dentro del texto del bloque de cierre (fondo roble) */
+.cta-final p a { color: #fff; text-decoration-color: rgba(255, 255, 255, 0.7); }
+.cta-final p a:hover { color: var(--ink); }
